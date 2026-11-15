@@ -57,6 +57,26 @@
       "date": "2026-11-01",
       "score": 36.5,
       "recent_relevant_works": 11
+    },
+    {
+      "date": "2026-11-15",
+      "score": 7.5,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "seed"
+      ],
+      "outside_network": false,
+      "reappearing": true,
+      "emerging_activity": false,
+      "appearances": 3,
+      "weeks_seen": 2,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-10-29",
+      "last_seen": "2026-11-15"
     }
   ],
   "A5051222883": [
@@ -117,6 +137,28 @@
       "date": "2026-11-01",
       "score": 23.5,
       "recent_relevant_works": 4
+    },
+    {
+      "date": "2026-11-15",
+      "score": 20.5,
+      "recent_relevant_works": 6,
+      "recent_relevant_papers": 6,
+      "relevant_papers": 9,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": true,
+      "emerging_activity": true,
+      "appearances": 3,
+      "weeks_seen": 2,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-10-29",
+      "last_seen": "2026-11-15"
     }
   ],
   "A5069715513": [
@@ -141,6 +183,28 @@
       "date": "2026-11-01",
       "score": 26.5,
       "recent_relevant_works": 4
+    },
+    {
+      "date": "2026-11-15",
+      "score": 20.5,
+      "recent_relevant_works": 7,
+      "recent_relevant_papers": 7,
+      "relevant_papers": 9,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": true,
+      "emerging_activity": true,
+      "appearances": 3,
+      "weeks_seen": 2,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-10-29",
+      "last_seen": "2026-11-15"
     }
   ],
   "A5101457849": [
@@ -1146,6 +1210,397 @@
       "consecutive_weeks": 1,
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11"
+    }
+  ],
+  "A5040262818": [
+    {
+      "date": "2026-11-15",
+      "score": 20.0,
+      "recent_relevant_works": 15,
+      "recent_relevant_papers": 15,
+      "relevant_papers": 27,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5080752278": [
+    {
+      "date": "2026-11-15",
+      "score": 20.0,
+      "recent_relevant_works": 11,
+      "recent_relevant_papers": 11,
+      "relevant_papers": 21,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5044189271": [
+    {
+      "date": "2026-11-15",
+      "score": 20.0,
+      "recent_relevant_works": 5,
+      "recent_relevant_papers": 5,
+      "relevant_papers": 6,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5014630033": [
+    {
+      "date": "2026-11-15",
+      "score": 19.5,
+      "recent_relevant_works": 7,
+      "recent_relevant_papers": 7,
+      "relevant_papers": 14,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5091133533": [
+    {
+      "date": "2026-11-15",
+      "score": 19.5,
+      "recent_relevant_works": 5,
+      "recent_relevant_papers": 5,
+      "relevant_papers": 10,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5018193063": [
+    {
+      "date": "2026-11-15",
+      "score": 19.5,
+      "recent_relevant_works": 5,
+      "recent_relevant_papers": 5,
+      "relevant_papers": 10,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5083456502": [
+    {
+      "date": "2026-11-15",
+      "score": 15.5,
+      "recent_relevant_works": 3,
+      "recent_relevant_papers": 3,
+      "relevant_papers": 3,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5159171940": [
+    {
+      "date": "2026-11-15",
+      "score": 12.5,
+      "recent_relevant_works": 2,
+      "recent_relevant_papers": 2,
+      "relevant_papers": 2,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5116832385": [
+    {
+      "date": "2026-11-15",
+      "score": 12.5,
+      "recent_relevant_works": 2,
+      "recent_relevant_papers": 2,
+      "relevant_papers": 2,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": true,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5059706933": [
+    {
+      "date": "2026-11-15",
+      "score": 10.5,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 2,
+      "status": "RECOMMENDED",
+      "category": "RECOMMENDED",
+      "routes": [
+        "literature",
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5161430525": [
+    {
+      "date": "2026-11-15",
+      "score": 8.0,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5161426062": [
+    {
+      "date": "2026-11-15",
+      "score": 8.0,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5015682884": [
+    {
+      "date": "2026-11-15",
+      "score": 8.0,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5091436752": [
+    {
+      "date": "2026-11-15",
+      "score": 8.0,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5161443880": [
+    {
+      "date": "2026-11-15",
+      "score": 8.0,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5158828804": [
+    {
+      "date": "2026-11-15",
+      "score": 8.0,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "topic"
+      ],
+      "outside_network": true,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
+    }
+  ],
+  "A5137195498": [
+    {
+      "date": "2026-11-15",
+      "score": 8.0,
+      "recent_relevant_works": 1,
+      "recent_relevant_papers": 1,
+      "relevant_papers": 1,
+      "status": "WATCH",
+      "category": "WATCH",
+      "routes": [
+        "seed",
+        "topic"
+      ],
+      "outside_network": false,
+      "reappearing": false,
+      "emerging_activity": false,
+      "appearances": 1,
+      "weeks_seen": 1,
+      "consecutive_weeks": 1,
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-15"
     }
   ]
 }

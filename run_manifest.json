@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-11T06:44:50.793607+00:00",
+  "generated_at": "2026-11-15T06:47:44.051494+00:00",
   "status": "ok",
   "complete": true,
   "dry_run": false,
   "search_routes": {
     "seed": {
-      "attempted": 23,
-      "succeeded": 23,
+      "attempted": 24,
+      "succeeded": 24,
       "failed": 0
     },
     "topic": {
@@ -28,18 +28,18 @@
   ],
   "failed_search_routes": [],
   "openalex": {
-    "requests": 52,
+    "requests": 53,
     "by_route": {
-      "seed": 23,
+      "seed": 24,
       "topic": 4,
       "radar": 25
     },
     "failed": 0,
     "failed_by_route": {},
     "retries": 0,
-    "cost_usd": 0.0088,
-    "credits": 88,
-    "remaining_usd": 0.0912,
+    "cost_usd": 0.0089,
+    "credits": 89,
+    "remaining_usd": 0.0911,
     "api_key_present": false
   },
   "llm_calls": 0,
@@ -49,19 +49,19 @@
     "updated": true,
     "planned": true,
     "path": "seen_works.json",
-    "qualifying_ids": 9,
+    "qualifying_ids": 35,
     "error": null
   },
   "counts": {
-    "papers": 9,
-    "reported_weekly": 9,
+    "papers": 35,
+    "reported_weekly": 35,
     "reported_issue": 8,
-    "researcher_candidates": 92,
-    "researcher_recommended": 7,
-    "researcher_watch": 85,
-    "researcher_outside_network": 83,
-    "researcher_reappearing": 1,
-    "researcher_emerging_activity": 5
+    "researcher_candidates": 225,
+    "researcher_recommended": 12,
+    "researcher_watch": 213,
+    "researcher_outside_network": 205,
+    "researcher_reappearing": 4,
+    "researcher_emerging_activity": 11
   },
   "outputs": {
     "weekly_papers_json": "weekly_papers.json",
