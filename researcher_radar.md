@@ -1,257 +1,247 @@
 # Researcher Radar
 
-**Generated:** 2026-11-25
+**Generated:** 2026-11-29
 
 > Recommendations require publication/topic evidence. Coauthorship alone is not sufficient. Categories are discovery aids, not scientific-quality or career-stage judgments.
 
 ## Summary
 
-- Candidates evaluated: 83
+- Candidates evaluated: 166
 - RECOMMENDED: 16
-- WATCH: 67
-- OUTSIDE_NETWORK: 55
-- REAPPEARING: 5
-- EMERGING_ACTIVITY: 9
+- WATCH: 150
+- OUTSIDE_NETWORK: 158
+- REAPPEARING: 0
+- EMERGING_ACTIVITY: 13
 - Featured in this report: 20
 
 ## Recommended researchers
 
-### 1. Ali Esfandiar
+### 1. Junqiu Liu
 
-- **OpenAlex:** https://openalex.org/A5042727456
-- **Institution:** Max Planck Institute for Polymer Research
+- **OpenAlex:** https://openalex.org/A5100655245
+- **Institution:** Hangzhou Normal University
 - **Status:** RECOMMENDED
-- **Signals:** REAPPEARING, EMERGING_ACTIVITY
-- **Routes:** recurring-literature + seed-author + topic-first
-- **Evidence:** 8 relevant paper(s), 4 recent; 4 seed connection(s)
-- **Matched keywords:** graphene, 2D materials, nanochannel, nanopore, confined water, nanoconfined water
-- **History:** first seen 2026-10-29; last seen 2026-11-25; 3 appearance(s), 2 week(s), 1 consecutive
-- **Emerging activity:** recent rate 2.00/year versus earlier 1.33/year
-- **Why:** routes: recurring-literature + seed-author + topic-first; 8 relevant paper(s); 4 in the recent window; matched keywords: graphene, 2D materials, nanochannel, nanopore, confined water, nanoconfined water; matched queries: interfacial water; seed coauthorship evidence: Angelos Michaelides, Laura Fumagalli, Lydéric Bocquet, Mischa Bonn; appeared in 3 weekly run(s), 1 consecutive week(s); emerging recent activity: recent rate 2.00/year versus earlier 1.33/year.
+- **Signals:** OUTSIDE_NETWORK, EMERGING_ACTIVITY
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 18 relevant paper(s), 11 recent; 0 seed connection(s)
+- **Matched keywords:** nanochannel, nanopore, ion transport, hydrogen bond, proton transport, nanochannels
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** recent rate 5.50/year versus earlier 2.33/year
+- **Why:** routes: recurring-literature + topic-first; 18 relevant paper(s); 11 in the recent window; matched keywords: nanochannel, nanopore, ion transport, hydrogen bond, proton transport, nanochannels; matched queries: interfacial water; no seed-author connection observed; emerging recent activity: recent rate 5.50/year versus earlier 2.33/year.
 
 **Evidence works:**
 
-- 2026-11-21 — Heterodyne-Detected Sum-Frequency Generation Spectroscopy at Two-Dimensional Material–Water Interfaces: A Practical Guide [seed, topic]
-- 2025-10-15 — In-plane dielectric constant and conductivity of confined water [literature, seed]
-- 2025-08-06 — Spontaneous Surface Charging and Janus Nature of the Hexagonal Boron Nitride–Water Interface [literature, seed]
-- 2025-04-24 — Disentangling conduction pathways at the ionic–electronic interface in EMI-TFSI-covered graphene transistors [literature, seed]
-- 2022-11-25 — Tunable Gain SnS2/InSe Van der Waals Heterostructure Photodetector [literature]
+- 2026-11-24 — Water-Hydrogen-Bond Networks as a Design Principle for Ice Control: Lessons from Antifreeze Proteins and Biomimetic Materials [topic]
+- 2026-08-26 — A Temperature‐Sensitive Dual Ion Channel Based on Quinoline Helix for H + /Cl − Cotransport With Remarkable Antitumor Effect [literature]
+- 2026-08-26 — A Temperature‐Sensitive Dual Ion Channel Based on Quinoline Helix for H + /Cl − Cotransport With Remarkable Antitumor Effect [literature]
+- 2026-06-29 — Functionalization‐Level‐Dependent Transport Activity and Cancer Cell‐Activated Characteristic via Polyether‐Based Artificial Proton Transport System [literature]
+- 2026-04-27 — Dual pH- and Concentration-Dependent K + Transporter with Auto-Regulation and Anticancer Activity [literature]
 
-### 2. Arsh S. Hazrah
+### 2. Kazuki Miyata
 
-- **OpenAlex:** https://openalex.org/A5032544556
-- **Institution:** Max Planck Institute for Polymer Research
+- **OpenAlex:** https://openalex.org/A5004951088
+- **Institution:** Kanazawa University
 - **Status:** RECOMMENDED
-- **Signals:** REAPPEARING, EMERGING_ACTIVITY
-- **Routes:** recurring-literature + seed-author + topic-first
-- **Evidence:** 6 relevant paper(s), 6 recent; 3 seed connection(s)
-- **Matched keywords:** interfacial water, water interface, nanofluidic, nanofluidics, hexagonal boron nitride, hBN
-- **History:** first seen 2026-11-01; last seen 2026-11-25; 2 appearance(s), 2 week(s), 1 consecutive
-- **Emerging activity:** 6 recent paper(s) with no earlier relevant papers in the analysis window
-- **Why:** routes: recurring-literature + seed-author + topic-first; 6 relevant paper(s); 6 in the recent window; matched keywords: interfacial water, water interface, nanofluidic, nanofluidics, hexagonal boron nitride, hBN; matched queries: interfacial water; seed coauthorship evidence: Angelos Michaelides, Lydéric Bocquet, Mischa Bonn; appeared in 2 weekly run(s), 1 consecutive week(s); emerging recent activity: 6 recent paper(s) with no earlier relevant papers in the analysis window.
+- **Signals:** OUTSIDE_NETWORK, EMERGING_ACTIVITY
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 15 relevant paper(s), 9 recent; 0 seed connection(s)
+- **Matched keywords:** atomic force microscopy, AFM, hydration layer, interfacial water, solid-liquid interface, hydrogen bond
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** recent rate 4.50/year versus earlier 2.00/year
+- **Why:** routes: recurring-literature + topic-first; 15 relevant paper(s); 9 in the recent window; matched keywords: atomic force microscopy, AFM, hydration layer, interfacial water, solid-liquid interface, hydrogen bond; matched queries: interfacial water; no seed-author connection observed; emerging recent activity: recent rate 4.50/year versus earlier 2.00/year.
 
 **Evidence works:**
 
-- 2026-11-21 — Heterodyne-Detected Sum-Frequency Generation Spectroscopy at Two-Dimensional Material–Water Interfaces: A Practical Guide [seed, topic]
-- 2026-10-27 — Ultrafast Nonlinear Vibrational Spectroscopy of Aqueous Solutions at Surfaces and in Heterogeneous Environments [literature, seed]
-- 2026-09-14 — Visible light leaves evaporation and interfacial structure of neat water unchanged at the air–water interface [literature, seed]
-- 2025-12-03 — Reevaluating Anomalous Electric Fields at the Air–Water Interface: A Surface-Specific Spectroscopic Survey [literature, seed]
-- 2025-09-04 — Anomalous hydration of glycolipid ohmline revealed by surface-specific vibrational spectroscopy [literature, seed]
+- 2026-11-21 — Probing the templating effect of self-assembled peptide-hydrocarbon monolayers on interfacial water structure via 3D-AFM and MD simulations [topic]
+- 2026-08-26 — Peptides display multilayered hydration shell substructures dictated by sequence-specific surface chemistry [literature]
+- 2026-04-06 — Hydration-Mediated Energy Landscapes Govern Rotational Flexibility in Membrane-Bound Annexin V Assemblies [literature]
+- 2025-10-16 — Interplay between β-Chitin Nanocrystal Supramolecular Architecture and Water Structuring: Insights from Three-Dimensional Atomic force Microscopy Measurements and Molecular Dynamics Simulations [literature]
+- 2025-10-12 — Probing Nanomechanics by Direct Indentation Using Nanoendoscopy-AFM Reveals the Nuclear Elasticity Transition in Cancer Cells [literature]
 
-### 3. Takashi Taniguchi
+### 3. Dayang Wang
 
-- **OpenAlex:** https://openalex.org/A5041573207
-- **Institution:** National Institute for Materials Science
+- **OpenAlex:** https://openalex.org/A5052821031
+- **Institution:** Jilin University
+- **Status:** RECOMMENDED
+- **Signals:** OUTSIDE_NETWORK, EMERGING_ACTIVITY
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 6 relevant paper(s), 5 recent; 0 seed connection(s)
+- **Matched keywords:** hydrogen bond, TiO2, interfacial water, hydrogen-bond network, 2D materials, surface hydration
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** recent rate 2.50/year versus earlier 0.33/year
+- **Why:** routes: recurring-literature + topic-first; 6 relevant paper(s); 5 in the recent window; matched keywords: hydrogen bond, TiO2, interfacial water, hydrogen-bond network, 2D materials, surface hydration; matched queries: interfacial water; no seed-author connection observed; emerging recent activity: recent rate 2.50/year versus earlier 0.33/year.
+
+**Evidence works:**
+
+- 2026-11-24 — Water-Hydrogen-Bond Networks as a Design Principle for Ice Control: Lessons from Antifreeze Proteins and Biomimetic Materials [topic]
+- 2026-08-06 — Hydrogen‐Bond Mediated Synthesis of Conductive Quantum Dots for All‐Ink Optoelectronic Devices [literature]
+- 2025-09-03 — Downward Bound for Upward Leap in Surface Energy: A Strategic Approach to Crafting Durable, Adhesive, All-Purpose, Self-Cleaning Poly(vinyl alcohol) Coatings [literature]
+- 2025-04-11 — Holistic Molecular Design of Ionic Surfaces for Tailored Water Wettability and Technical Applications [literature]
+- 2025-02-17 — Leveraging Carbon Quantum Dot Spacers as Dual Proton/Electron Boosters to Upgrade TiO 2 @Polydopamine Photocatalysts for pH‐Resilient Conversion of O 2 into H 2 O 2 [literature]
+
+### 4. Xiahui Gui
+
+- **OpenAlex:** https://openalex.org/A5076493193
+- **Institution:** China University of Mining and Technology
 - **Status:** RECOMMENDED
 - **Signals:** EMERGING_ACTIVITY
 - **Routes:** recurring-literature + seed-author + topic-first
-- **Evidence:** 107 relevant paper(s), 107 recent; 3 seed connection(s)
-- **Matched keywords:** 2D materials, graphene, hexagonal boron nitride, van der Waals heterostructure, hBN, dielectric constant
-- **History:** first seen 2026-11-25; last seen 2026-11-25; 1 appearance(s), 1 week(s), 1 consecutive
-- **Emerging activity:** 107 recent paper(s) with no earlier relevant papers in the analysis window
-- **Why:** routes: recurring-literature + seed-author + topic-first; 107 relevant paper(s); 107 in the recent window; matched keywords: 2D materials, graphene, hexagonal boron nitride, van der Waals heterostructure, hBN, dielectric constant; matched queries: interfacial water; seed coauthorship evidence: Artem Mishchenko, Kostya S. Novoselov, Mischa Bonn; emerging recent activity: 107 recent paper(s) with no earlier relevant papers in the analysis window.
+- **Evidence:** 13 relevant paper(s), 7 recent; 1 seed connection(s)
+- **Matched keywords:** hydrogen bond, AFM, water interface, atomic force microscopy, montmorillonite, clay mineral
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** recent rate 3.50/year versus earlier 2.00/year
+- **Why:** routes: recurring-literature + seed-author + topic-first; 13 relevant paper(s); 7 in the recent window; matched keywords: hydrogen bond, AFM, water interface, atomic force microscopy, montmorillonite, clay mineral; matched queries: interfacial water; seed coauthorship evidence: Mischa Bonn; emerging recent activity: recent rate 3.50/year versus earlier 2.00/year.
 
 **Evidence works:**
 
-- 2026-11-21 — Heterodyne-Detected Sum-Frequency Generation Spectroscopy at Two-Dimensional Material–Water Interfaces: A Practical Guide [seed, topic]
-- 2026-11-18 — Flat-band-induced integer doping and phase transition in monolayer graphene [literature, seed]
-- 2026-11-12 — Giant elastoresistance in magic-angle twisted bilayer graphene [literature]
-- 2026-11-05 — Atomically resolved exciton emission from single defects in MoS2 [literature]
-- 2026-10-30 — Thermal Stability of Near-60° Twisted MoS2 Bilayers with Implications for Twistronic Optoelectronic Devices [literature]
+- 2026-11-23 — Non-equivalent interfacial wetting behavior under similar apparent wettability: Insights from wetting film dynamics, AFM adhesion, and molecular dynamics simulation [topic]
+- 2026-09-02 — Molecular and mechanic insights into stability and interfacial regulation of nanoemulsion collector for low-rank coal flotation [literature]
+- 2026-05-06 — Ions Inhibiting/Promoting the Adhesion Between Coals and Bubbles: The Effect of Ions on Hydrophobic Attraction and Electrical Repulsion [literature]
+- 2026-02-11 — Interfacial mechanisms of benzene ring substituent position effects in low-rank coal flotation [literature]
+- 2026-01-16 — Wettability and bubble attachment of porous coal surface: insights from molecular dynamics simulation [literature]
 
-### 4. Yongkang Wang
+### 5. Yaowen Xing
 
-- **OpenAlex:** https://openalex.org/A5101457849
-- **Institution:** Max Planck Institute for Polymer Research
-- **Status:** RECOMMENDED
-- **Signals:** REAPPEARING
-- **Routes:** recurring-literature + seed-author + topic-first
-- **Evidence:** 20 relevant paper(s), 8 recent; 6 seed connection(s)
-- **Matched keywords:** interfacial water, water interface, graphene, nanofluidic, hydrogen bond, nanofluidics
-- **History:** first seen 2026-10-29; last seen 2026-11-25; 3 appearance(s), 2 week(s), 1 consecutive
-- **Emerging activity:** No
-- **Why:** routes: recurring-literature + seed-author + topic-first; 20 relevant paper(s); 8 in the recent window; matched keywords: interfacial water, water interface, graphene, nanofluidic, hydrogen bond, nanofluidics; matched queries: interfacial water; seed coauthorship evidence: Aleksandr Noy, Angelos Michaelides, Lydéric Bocquet, Mischa Bonn; appeared in 3 weekly run(s), 1 consecutive week(s).
-
-**Evidence works:**
-
-- 2026-11-21 — Heterodyne-Detected Sum-Frequency Generation Spectroscopy at Two-Dimensional Material–Water Interfaces: A Practical Guide [seed, topic]
-- 2026-09-14 — Visible light leaves evaporation and interfacial structure of neat water unchanged at the air–water interface [literature, seed]
-- 2026-09-04 — Stimuli-responsive flows in angstrom-scale channels: general discussion [literature, seed]
-- 2026-04-10 — Wetting transparency of graphene across length scales: Macroscopic transparency but nanoscopic mirror-like behavior [literature, seed]
-- 2026-03-19 — Breaking the Air–Water Paradigm: Ion Behavior at Hydrophobic Solid–Water Interfaces [literature, seed]
-
-### 5. Yuki Maekawa
-
-- **OpenAlex:** https://openalex.org/A5023558516
-- **Institution:** Tokyo University of Science
-- **Status:** RECOMMENDED
-- **Signals:** OUTSIDE_NETWORK, REAPPEARING, EMERGING_ACTIVITY
-- **Routes:** recurring-literature + topic-first
-- **Evidence:** 6 relevant paper(s), 3 recent; 0 seed connection(s)
-- **Matched keywords:** nanochannel, nanopore, confined water, hydrogen bond, graphene, hydrogen-bond network
-- **History:** first seen 2026-11-22; last seen 2026-11-25; 2 appearance(s), 2 week(s), 2 consecutive
-- **Emerging activity:** recent rate 1.50/year versus earlier 1.00/year
-- **Why:** routes: recurring-literature + topic-first; 6 relevant paper(s); 3 in the recent window; matched keywords: nanochannel, nanopore, confined water, hydrogen bond, graphene, hydrogen-bond network; matched queries: confined water; no seed-author connection observed; appeared in 2 weekly run(s), 2 consecutive week(s); emerging recent activity: recent rate 1.50/year versus earlier 1.00/year.
-
-**Evidence works:**
-
-- 2026-11-21 — Critical Role of Wall–Hydrogen Excluded-Volume Interactions in the Freezing of Monolayer Water Confined in Subnanometer Graphene Slits [topic]
-- 2026-11-19 — Structure-transport relationships in water confined between graphene sheets [literature]
-- 2025-04-30 — Effects of the curvature of carbon nanotubes on the structure and thermodynamics of adsorbed water [literature]
-- 2024-08-01 — Structure and dynamics of adsorbed water on carbon nanotubes: a molecular dynamics simulation [literature]
-- 2023-12-27 — Molecular dynamics simulation on the dielectric properties of water confined in a nanospace between graphene and a h-BN substrate [literature]
-
-### 6. Yoshikazu Homma
-
-- **OpenAlex:** https://openalex.org/A5056714217
-- **Institution:** Tokyo University of Science
-- **Status:** RECOMMENDED
-- **Signals:** OUTSIDE_NETWORK, REAPPEARING, EMERGING_ACTIVITY
-- **Routes:** recurring-literature + topic-first
-- **Evidence:** 5 relevant paper(s), 3 recent; 0 seed connection(s)
-- **Matched keywords:** nanochannel, nanopore, hydrogen bond, confined water, hydrogen-bond network, graphene
-- **History:** first seen 2026-11-22; last seen 2026-11-25; 2 appearance(s), 2 week(s), 2 consecutive
-- **Emerging activity:** recent rate 1.50/year versus earlier 0.67/year
-- **Why:** routes: recurring-literature + topic-first; 5 relevant paper(s); 3 in the recent window; matched keywords: nanochannel, nanopore, hydrogen bond, confined water, hydrogen-bond network, graphene; matched queries: confined water; no seed-author connection observed; appeared in 2 weekly run(s), 2 consecutive week(s); emerging recent activity: recent rate 1.50/year versus earlier 0.67/year.
-
-**Evidence works:**
-
-- 2026-11-21 — Critical Role of Wall–Hydrogen Excluded-Volume Interactions in the Freezing of Monolayer Water Confined in Subnanometer Graphene Slits [topic]
-- 2026-11-19 — Structure-transport relationships in water confined between graphene sheets [literature]
-- 2025-04-30 — Effects of the curvature of carbon nanotubes on the structure and thermodynamics of adsorbed water [literature]
-- 2024-08-01 — Structure and dynamics of adsorbed water on carbon nanotubes: a molecular dynamics simulation [literature]
-- 2023-08-01 — Coexistence of slow and fast dynamics in interfacial water around a carbon nanotube [literature]
-
-### 7. Yusong Tu
-
-- **OpenAlex:** https://openalex.org/A5005861813
-- **Institution:** Yangzhou University
-- **Status:** RECOMMENDED
-- **Signals:** OUTSIDE_NETWORK
-- **Routes:** recurring-literature + topic-first
-- **Evidence:** 20 relevant paper(s), 6 recent; 0 seed connection(s)
-- **Matched keywords:** graphene, 2D materials, nanochannel, nanopore, hydrogen bond, interfacial water
-- **History:** first seen 2026-11-25; last seen 2026-11-25; 1 appearance(s), 1 week(s), 1 consecutive
-- **Emerging activity:** No
-- **Why:** routes: recurring-literature + topic-first; 20 relevant paper(s); 6 in the recent window; matched keywords: graphene, 2D materials, nanochannel, nanopore, hydrogen bond, interfacial water; matched queries: interfacial water; no seed-author connection observed.
-
-**Evidence works:**
-
-- 2026-11-23 — Ion–adsorbate–solvent organization and acceptor-dependent hydrogen transfer at a K+-containing aqueous interface [topic]
-- 2026-10-20 — Structures, properties, and applications of two-dimensional C 3 N and derivatives [literature]
-- 2026-06-23 — Ion-specific regulation of epoxy conversion and hydroxyl migration on graphene oxide [literature]
-- 2025-12-05 — Fast Thermoelectric Responses from Unconventional Na‐I Stoichiometry in Reduced Graphene Oxide Films [literature]
-- 2025-05-28 — Unveiling the oxidation mechanisms of octa–penta graphene: a multidimensional exploration from first-principles to machine learning [literature]
-
-### 8. Zhe Zhang
-
-- **OpenAlex:** https://openalex.org/A5100443008
-- **Institution:** Yangzhou University
-- **Status:** RECOMMENDED
-- **Signals:** OUTSIDE_NETWORK
-- **Routes:** recurring-literature + topic-first
-- **Evidence:** 15 relevant paper(s), 4 recent; 0 seed connection(s)
-- **Matched keywords:** 2D materials, graphene, TiO2, ion transport, nanochannel, nanopore
-- **History:** first seen 2026-11-25; last seen 2026-11-25; 1 appearance(s), 1 week(s), 1 consecutive
-- **Emerging activity:** No
-- **Why:** routes: recurring-literature + topic-first; 15 relevant paper(s); 4 in the recent window; matched keywords: 2D materials, graphene, TiO2, ion transport, nanochannel, nanopore; matched queries: interfacial water; no seed-author connection observed.
-
-**Evidence works:**
-
-- 2026-11-23 — Ion–adsorbate–solvent organization and acceptor-dependent hydrogen transfer at a K+-containing aqueous interface [topic]
-- 2026-10-20 — Structures, properties, and applications of two-dimensional C 3 N and derivatives [literature]
-- 2025-11-17 — Defect-strain synergy tunes Au d-band center and triggers spontaneous O2 activation on goldene [literature]
-- 2025-05-28 — Unveiling the oxidation mechanisms of octa–penta graphene: a multidimensional exploration from first-principles to machine learning [literature]
-- 2024-07-27 — Ion current rectification coupled with asymmetric temperature and surface charge in ultrashort conical nanopores [literature]
-
-### 9. Joseph C. Shirley
-
-- **OpenAlex:** https://openalex.org/A5072964001
-- **Institution:** Max Planck Institute for Polymer Research
-- **Status:** RECOMMENDED
-- **Signals:** EMERGING_ACTIVITY
-- **Routes:** recurring-literature + seed-author + topic-first
-- **Evidence:** 4 relevant paper(s), 3 recent; 1 seed connection(s)
-- **Matched keywords:** interfacial water, water interface, hydrogen bond, confined water, nanoconfined water, nanofluidic
-- **History:** first seen 2026-11-25; last seen 2026-11-25; 1 appearance(s), 1 week(s), 1 consecutive
-- **Emerging activity:** recent rate 1.50/year versus earlier 0.33/year
-- **Why:** routes: recurring-literature + seed-author + topic-first; 4 relevant paper(s); 3 in the recent window; matched keywords: interfacial water, water interface, hydrogen bond, confined water, nanoconfined water, nanofluidic; matched queries: interfacial water; seed coauthorship evidence: Mischa Bonn; emerging recent activity: recent rate 1.50/year versus earlier 0.33/year.
-
-**Evidence works:**
-
-- 2026-11-21 — Heterodyne-Detected Sum-Frequency Generation Spectroscopy at Two-Dimensional Material–Water Interfaces: A Practical Guide [seed, topic]
-- 2026-09-14 — Visible light leaves evaporation and interfacial structure of neat water unchanged at the air–water interface [literature, seed]
-- 2025-12-03 — Reevaluating Anomalous Electric Fields at the Air–Water Interface: A Surface-Specific Spectroscopic Survey [literature, seed]
-- 2023-03-16 — Forced Interactions: Ionic Polymers at Charged Surfactant Interfaces [literature]
-
-### 10. Shyam Parshotam
-
-- **OpenAlex:** https://openalex.org/A5061113641
-- **Institution:** Max Planck Institute for Polymer Research
+- **OpenAlex:** https://openalex.org/A5081463257
+- **Institution:** China University of Mining and Technology
 - **Status:** RECOMMENDED
 - **Signals:** None
 - **Routes:** recurring-literature + seed-author + topic-first
-- **Evidence:** 6 relevant paper(s), 1 recent; 1 seed connection(s)
-- **Matched keywords:** water interface, electric double layer, interfacial water, confined water, nanoconfined water, nanofluidic
-- **History:** first seen 2026-11-25; last seen 2026-11-25; 1 appearance(s), 1 week(s), 1 consecutive
+- **Evidence:** 16 relevant paper(s), 7 recent; 1 seed connection(s)
+- **Matched keywords:** AFM, atomic force microscopy, hydrogen bond, clay mineral, water interface, montmorillonite
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
 - **Emerging activity:** No
-- **Why:** routes: recurring-literature + seed-author + topic-first; 6 relevant paper(s); 1 in the recent window; matched keywords: water interface, electric double layer, interfacial water, confined water, nanoconfined water, nanofluidic; matched queries: interfacial water; seed coauthorship evidence: Mischa Bonn.
+- **Why:** routes: recurring-literature + seed-author + topic-first; 16 relevant paper(s); 7 in the recent window; matched keywords: AFM, atomic force microscopy, hydrogen bond, clay mineral, water interface, montmorillonite; matched queries: interfacial water; seed coauthorship evidence: Mischa Bonn.
 
 **Evidence works:**
 
-- 2026-11-21 — Heterodyne-Detected Sum-Frequency Generation Spectroscopy at Two-Dimensional Material–Water Interfaces: A Practical Guide [seed, topic]
-- 2024-08-29 — Separating Hofmeister Trends in Stern and Diffuse Layers at a Charged Interface [literature]
-- 2024-05-30 — Influence of Charged Site Density on Local Electric Fields and Polar Solvent Organization at Oxide Interfaces [literature]
-- 2023-04-25 — Revealing Silica’s pH-Dependent Second Harmonic Generation Response with Overcharging [literature]
-- 2022-12-14 — Influence of the Hydrogen-Bonding Environment on Vibrational Coupling in the Electrical Double Layer at the Silica/Aqueous Interface [literature]
+- 2026-11-23 — Non-equivalent interfacial wetting behavior under similar apparent wettability: Insights from wetting film dynamics, AFM adhesion, and molecular dynamics simulation [topic]
+- 2026-09-02 — Molecular and mechanic insights into stability and interfacial regulation of nanoemulsion collector for low-rank coal flotation [literature]
+- 2026-05-06 — Ions Inhibiting/Promoting the Adhesion Between Coals and Bubbles: The Effect of Ions on Hydrophobic Attraction and Electrical Repulsion [literature]
+- 2026-02-11 — Interfacial mechanisms of benzene ring substituent position effects in low-rank coal flotation [literature]
+- 2026-01-01 — Mechanism of short-range hydrophobic force based on water molecule rearrangement at solid-liquid interfaces [literature]
+
+### 6. Zhenhui Qi
+
+- **OpenAlex:** https://openalex.org/A5081603129
+- **Institution:** Northwestern Polytechnical University
+- **Status:** RECOMMENDED
+- **Signals:** OUTSIDE_NETWORK, EMERGING_ACTIVITY
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 4 relevant paper(s), 4 recent; 0 seed connection(s)
+- **Matched keywords:** hydrogen bond, interfacial water, hydrogen-bond network, ion transport, nanochannel, nanopore
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** 4 recent paper(s) with no earlier relevant papers in the analysis window
+- **Why:** routes: recurring-literature + topic-first; 4 relevant paper(s); 4 in the recent window; matched keywords: hydrogen bond, interfacial water, hydrogen-bond network, ion transport, nanochannel, nanopore; matched queries: interfacial water; no seed-author connection observed; emerging recent activity: 4 recent paper(s) with no earlier relevant papers in the analysis window.
+
+**Evidence works:**
+
+- 2026-11-24 — Water-Hydrogen-Bond Networks as a Design Principle for Ice Control: Lessons from Antifreeze Proteins and Biomimetic Materials [topic]
+- 2025-11-19 — Hydroxyl‐Rich Hyperbranched Polyglycerol Additive for Low‐Temperature Aqueous Zinc Batteries: Sustained and Efficient Dehydration and High‐Conductivity [literature]
+- 2025-02-21 — Mechanosensitive and pH‐Gated Butterfly‐Shaped Artificial Ion Channel for High‐Selective K + Transport and Cancer Cell Apoptosis [literature]
+- 2025-01-22 — Molecular engineering of supramolecular polymer adhesive with confined water and a single crown ether [literature]
+
+### 7. Deke Zhang
+
+- **OpenAlex:** https://openalex.org/A5075020148
+- **Institution:** China University of Mining and Technology
+- **Status:** RECOMMENDED
+- **Signals:** OUTSIDE_NETWORK, EMERGING_ACTIVITY
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 4 relevant paper(s), 4 recent; 0 seed connection(s)
+- **Matched keywords:** hydrogen bond, AFM, interfacial water, atomic force microscopy, water interface, solid-liquid interface
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** 4 recent paper(s) with no earlier relevant papers in the analysis window
+- **Why:** routes: recurring-literature + topic-first; 4 relevant paper(s); 4 in the recent window; matched keywords: hydrogen bond, AFM, interfacial water, atomic force microscopy, water interface, solid-liquid interface; matched queries: interfacial water; no seed-author connection observed; emerging recent activity: 4 recent paper(s) with no earlier relevant papers in the analysis window.
+
+**Evidence works:**
+
+- 2026-11-23 — Non-equivalent interfacial wetting behavior under similar apparent wettability: Insights from wetting film dynamics, AFM adhesion, and molecular dynamics simulation [topic]
+- 2026-08-04 — Study on the application and mechanism of disodium laureth sulfosuccinate (DLSS) as efficient collector in the flotation separation of macerals [literature]
+- 2026-02-11 — Interfacial mechanisms of benzene ring substituent position effects in low-rank coal flotation [literature]
+- 2026-01-01 — Mechanism of short-range hydrophobic force based on water molecule rearrangement at solid-liquid interfaces [literature]
+
+### 8. Chongling Cheng
+
+- **OpenAlex:** https://openalex.org/A5101443060
+- **Institution:** Southeast University
+- **Status:** RECOMMENDED
+- **Signals:** OUTSIDE_NETWORK, EMERGING_ACTIVITY
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 4 relevant paper(s), 3 recent; 0 seed connection(s)
+- **Matched keywords:** hydrogen bond, interfacial water, hydrogen-bond network, surface hydration, hydration layer, ion hydration
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** recent rate 1.50/year versus earlier 0.33/year
+- **Why:** routes: recurring-literature + topic-first; 4 relevant paper(s); 3 in the recent window; matched keywords: hydrogen bond, interfacial water, hydrogen-bond network, surface hydration, hydration layer, ion hydration; matched queries: interfacial water; no seed-author connection observed; emerging recent activity: recent rate 1.50/year versus earlier 0.33/year.
+
+**Evidence works:**
+
+- 2026-11-24 — Water-Hydrogen-Bond Networks as a Design Principle for Ice Control: Lessons from Antifreeze Proteins and Biomimetic Materials [topic]
+- 2025-09-03 — Downward Bound for Upward Leap in Surface Energy: A Strategic Approach to Crafting Durable, Adhesive, All-Purpose, Self-Cleaning Poly(vinyl alcohol) Coatings [literature]
+- 2025-04-11 — Holistic Molecular Design of Ionic Surfaces for Tailored Water Wettability and Technical Applications [literature]
+- 2023-01-01 — Carbon-regulated titania crystallization to construct a comprehensive palette of anatase/rutile mixed phases for advanced photocatalysis [literature]
+
+### 9. Nikolay A. Barinov
+
+- **OpenAlex:** https://openalex.org/A5024187939
+- **Institution:** Federal Medical-Biological Agency
+- **Status:** RECOMMENDED
+- **Signals:** OUTSIDE_NETWORK
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 8 relevant paper(s), 2 recent; 0 seed connection(s)
+- **Matched keywords:** atomic force microscopy, AFM, hBN, interfacial water, hexagonal boron nitride, montmorillonite
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** No
+- **Why:** routes: recurring-literature + topic-first; 8 relevant paper(s); 2 in the recent window; matched keywords: atomic force microscopy, AFM, hBN, interfacial water, hexagonal boron nitride, montmorillonite; matched queries: interfacial water; no seed-author connection observed.
+
+**Evidence works:**
+
+- 2026-11-21 — Probing the templating effect of self-assembled peptide-hydrocarbon monolayers on interfacial water structure via 3D-AFM and MD simulations [topic]
+- 2026-05-25 — Silver nanowire-modified AFM probes: A simple method to achieve enhanced nanoscale electrical mapping [literature]
+- 2024-10-15 — Применение стеклянных капилляров с внешним диаметром менее одного микрометра в манипуляторе, изготовленном на основе атомно-силового микроскопа [literature]
+- 2024-04-01 — Application of Glass Capillaries with an Outer Diameter of Less Than One Micrometer in a Manipulator Made Based on an Atomic Force Microscope [literature]
+- 2023-06-06 — Features of DNA–Montmorillonite Binding Visualized by Atomic Force Microscopy [literature]
+
+### 10. Evgeniy V. Dubrovin
+
+- **OpenAlex:** https://openalex.org/A5043263569
+- **Institution:** Federal Medical-Biological Agency
+- **Status:** RECOMMENDED
+- **Signals:** OUTSIDE_NETWORK
+- **Routes:** recurring-literature + topic-first
+- **Evidence:** 7 relevant paper(s), 2 recent; 0 seed connection(s)
+- **Matched keywords:** atomic force microscopy, AFM, interfacial water
+- **History:** first seen 2026-11-29; last seen 2026-11-29; 1 appearance(s), 1 week(s), 1 consecutive
+- **Emerging activity:** No
+- **Why:** routes: recurring-literature + topic-first; 7 relevant paper(s); 2 in the recent window; matched keywords: atomic force microscopy, AFM, interfacial water; matched queries: interfacial water; no seed-author connection observed.
+
+**Evidence works:**
+
+- 2026-11-21 — Probing the templating effect of self-assembled peptide-hydrocarbon monolayers on interfacial water structure via 3D-AFM and MD simulations [topic]
+- 2026-05-25 — Silver nanowire-modified AFM probes: A simple method to achieve enhanced nanoscale electrical mapping [literature]
+- 2024-10-17 — Bifunctional Copper Chelators Capable of Reducing Aβ Aggregation and Aβ-Induced Oxidative Stress [literature]
+- 2024-03-10 — Structural Insights into Plant Viruses Revealed by Small-Angle X-ray Scattering and Atomic Force Microscopy [literature]
+- 2024-01-25 — Atomic force microscopy of spherical intermediates on the pathway to fibril formation of influenza A virus nuclear export protein [literature]
 
 ## WATCH candidates
 
-- **Takahiro Yamamoto** — 1 relevant paper(s); 1 recent; matched confined water, nanochannel, hydrogen bond; queries confined water; no seed-author connection (routes: topic-first)
-- **Na Di** — 1 relevant paper(s); 1 recent; matched confined water, nanochannel, nanochannels; queries confined water; no seed-author connection (routes: topic-first)
-- **Ge Fu** — 1 relevant paper(s); 1 recent; matched confined water, nanochannel, hydrogen bond; queries confined water; no seed-author connection (routes: topic-first)
-- **Zhidong Yang** — 1 relevant paper(s); 1 recent; matched interfacial water, hydrogen bond, water interface; queries interfacial water; no seed-author connection (routes: topic-first)
+- **Zihai Yang** — 1 relevant paper(s); 1 recent; matched interfacial water, hydrogen bond, AFM; queries interfacial water; no seed-author connection (routes: topic-first)
+- **Yunchang Li** — 1 relevant paper(s); 1 recent; matched interfacial water, hydrogen bond, AFM; queries interfacial water; no seed-author connection (routes: topic-first)
+- **Yajie Zhou** — 1 relevant paper(s); 1 recent; matched interfacial water, hydrogen bond, hydrogen-bond network; queries interfacial water; no seed-author connection (routes: topic-first)
+- **Takeshi Fukuma** — 1 relevant paper(s); 1 recent; matched interfacial water, atomic force microscopy, AFM; queries interfacial water; no seed-author connection (routes: topic-first)
 
 ## Outside the current seed network
 
-- **Yuki Maekawa** — 6 relevant paper(s); 3 recent; matched nanochannel, nanopore, confined water; queries confined water; no seed-author connection; 2 weekly appearances (2 consecutive); emerging recent activity
-- **Yoshikazu Homma** — 5 relevant paper(s); 3 recent; matched nanochannel, nanopore, hydrogen bond; queries confined water; no seed-author connection; 2 weekly appearances (2 consecutive); emerging recent activity
-- **Yusong Tu** — 20 relevant paper(s); 6 recent; matched graphene, 2D materials, nanochannel; queries interfacial water; no seed-author connection
-- **Zhe Zhang** — 15 relevant paper(s); 4 recent; matched 2D materials, graphene, TiO2; queries interfacial water; no seed-author connection
-- **Jiadi Liu** — 2 relevant paper(s); 2 recent; matched nanochannel, nanopore, graphene; queries confined water; no seed-author connection; emerging recent activity
-- **Yu Liu** — 2 relevant paper(s); 1 recent; matched confined water, nanochannel, nanochannels; queries confined water; no seed-author connection
-- **Xiaoliang Wu** — 2 relevant paper(s); 1 recent; matched interfacial water, hydrogen bond, water interface; queries interfacial water; no seed-author connection
-- **Shuzeng Hou** — 2 relevant paper(s); 1 recent; matched confined water, nanochannel, hydrogen bond; queries confined water; no seed-author connection
-- **Takahiro Yamamoto** — 1 relevant paper(s); 1 recent; matched confined water, nanochannel, hydrogen bond; queries confined water; no seed-author connection
-- **Na Di** — 1 relevant paper(s); 1 recent; matched confined water, nanochannel, nanochannels; queries confined water; no seed-author connection
-
-## Reappearing researchers
-
-- **Ali Esfandiar** — 8 relevant paper(s); 4 recent; matched graphene, 2D materials, nanochannel; queries interfacial water; seed: Angelos Michaelides, Laura Fumagalli; 3 weekly appearances (1 consecutive); emerging recent activity
-- **Arsh S. Hazrah** — 6 relevant paper(s); 6 recent; matched interfacial water, water interface, nanofluidic; queries interfacial water; seed: Angelos Michaelides, Lydéric Bocquet; 2 weekly appearances (1 consecutive); emerging recent activity
-- **Yongkang Wang** — 20 relevant paper(s); 8 recent; matched interfacial water, water interface, graphene; queries interfacial water; seed: Aleksandr Noy, Angelos Michaelides; 3 weekly appearances (1 consecutive)
-- **Yuki Maekawa** — 6 relevant paper(s); 3 recent; matched nanochannel, nanopore, confined water; queries confined water; no seed-author connection; 2 weekly appearances (2 consecutive); emerging recent activity
-- **Yoshikazu Homma** — 5 relevant paper(s); 3 recent; matched nanochannel, nanopore, hydrogen bond; queries confined water; no seed-author connection; 2 weekly appearances (2 consecutive); emerging recent activity
+- **Junqiu Liu** — 18 relevant paper(s); 11 recent; matched nanochannel, nanopore, ion transport; queries interfacial water; no seed-author connection; emerging recent activity
+- **Kazuki Miyata** — 15 relevant paper(s); 9 recent; matched atomic force microscopy, AFM, hydration layer; queries interfacial water; no seed-author connection; emerging recent activity
+- **Dayang Wang** — 6 relevant paper(s); 5 recent; matched hydrogen bond, TiO2, interfacial water; queries interfacial water; no seed-author connection; emerging recent activity
+- **Zhenhui Qi** — 4 relevant paper(s); 4 recent; matched hydrogen bond, interfacial water, hydrogen-bond network; queries interfacial water; no seed-author connection; emerging recent activity
+- **Deke Zhang** — 4 relevant paper(s); 4 recent; matched hydrogen bond, AFM, interfacial water; queries interfacial water; no seed-author connection; emerging recent activity
+- **Chongling Cheng** — 4 relevant paper(s); 3 recent; matched hydrogen bond, interfacial water, hydrogen-bond network; queries interfacial water; no seed-author connection; emerging recent activity
+- **Nikolay A. Barinov** — 8 relevant paper(s); 2 recent; matched atomic force microscopy, AFM, hBN; queries interfacial water; no seed-author connection
+- **Evgeniy V. Dubrovin** — 7 relevant paper(s); 2 recent; matched atomic force microscopy, AFM, interfacial water; queries interfacial water; no seed-author connection
+- **Yan Ge** — 3 relevant paper(s); 3 recent; matched hydrogen bond, interfacial water, hydrogen-bond network; queries interfacial water; no seed-author connection; emerging recent activity
+- **Zhuohuan Guo** — 2 relevant paper(s); 2 recent; matched hydrogen bond, interfacial water, hydrogen-bond network; queries interfacial water; no seed-author connection; emerging recent activity
 
 ## Group map
 
