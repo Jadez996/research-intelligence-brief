@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T11:41:20.962293+00:00",
+  "generated_at": "2026-12-13T13:36:57.367119+00:00",
   "status": "ok",
   "complete": true,
   "dry_run": false,
@@ -49,19 +49,19 @@
     "updated": true,
     "planned": true,
     "path": "seen_works.json",
-    "qualifying_ids": 32,
+    "qualifying_ids": 31,
     "error": null
   },
   "counts": {
     "papers": 30,
     "reported_weekly": 30,
     "reported_issue": 13,
-    "researcher_candidates": 253,
-    "researcher_recommended": 29,
-    "researcher_watch": 224,
-    "researcher_outside_network": 161,
-    "researcher_reappearing": 2,
-    "researcher_emerging_activity": 27
+    "researcher_candidates": 220,
+    "researcher_recommended": 9,
+    "researcher_watch": 211,
+    "researcher_outside_network": 153,
+    "researcher_reappearing": 3,
+    "researcher_emerging_activity": 7
   },
   "outputs": {
     "weekly_papers_json": "weekly_papers.json",
