@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T05:18:14.268178+00:00",
+  "generated_at": "2026-12-23T06:15:59.442940+00:00",
   "window": {
-    "brief_start": "2026-12-05",
-    "brief_end": "2026-12-20",
-    "topic_start": "2026-11-05",
-    "topic_end": "2026-12-20"
+    "brief_start": "2026-12-08",
+    "brief_end": "2026-12-23",
+    "topic_start": "2026-11-08",
+    "topic_end": "2026-12-23"
   },
   "config_fingerprint": "e9704a1a685abba57b83cdb098c942ec87d0c21cd83df668871f903277785bc1",
   "run": {
     "status": "ok",
-    "retrieved": 179,
-    "evaluated": 47,
-    "qualifying": 22,
-    "skipped_seen": 130,
+    "retrieved": 174,
+    "evaluated": 33,
+    "qualifying": 10,
+    "skipped_seen": 139,
     "duplicates": 0,
     "excluded_type": 2,
     "below_threshold": 0,
-    "excluded_keyword": 1,
-    "topic_no_keyword": 24,
-    "topic_only_qualifying": 18,
-    "reported_weekly": 22,
-    "reported_issue": 11,
-    "researcher_candidates": 162,
-    "researcher_recommended": 10,
-    "researcher_watch": 152,
-    "researcher_outside_network": 136,
-    "researcher_reappearing": 5,
-    "researcher_emerging_activity": 7,
+    "excluded_keyword": 0,
+    "topic_no_keyword": 23,
+    "topic_only_qualifying": 9,
+    "reported_weekly": 10,
+    "reported_issue": 9,
+    "researcher_candidates": 85,
+    "researcher_recommended": 16,
+    "researcher_watch": 69,
+    "researcher_outside_network": 58,
+    "researcher_reappearing": 0,
+    "researcher_emerging_activity": 10,
     "seed_queries_succeeded": 24,
     "topic_queries_succeeded": 4,
     "openalex": {
@@ -52,206 +52,37 @@
   },
   "papers": [
     {
-      "id": "https://openalex.org/W7252871687",
-      "openalex_id": "W7252871687",
-      "doi": "https://doi.org/10.26434/chemrxiv.15014355/v1",
-      "title": "Visualizing Deacetylation Induced Surface Defects in Scalable Top-down Isolation of Chitin Nanocrystals",
-      "publication_date": "2026-12-18",
-      "publication_year": 2026,
-      "type": "preprint",
-      "source": "ChemRxiv",
-      "url": "https://doi.org/10.26434/chemrxiv.15014355/v1",
-      "score": 10.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 4,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 10.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "hydration layer",
-        "surface hydration",
-        "atomic force microscopy",
-        "AFM"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5028011008",
-          "name": "Vishnu Arumughan",
-          "position": "first",
-          "institutions": [
-            "Aalto University"
-          ]
-        },
-        {
-          "id": "A5016284749",
-          "name": "Ayhan Yurtsever",
-          "position": "middle",
-          "institutions": [
-            "Kanazawa University",
-            "Life Science Institute"
-          ]
-        },
-        {
-          "id": "A5084762075",
-          "name": "Ira Smal",
-          "position": "middle",
-          "institutions": [
-            "Aalto University"
-          ]
-        },
-        {
-          "id": "A5002757871",
-          "name": "Erlantz Lizundia",
-          "position": "middle",
-          "institutions": []
-        },
-        {
-          "id": "A5169652984",
-          "name": "Arun Teotia",
-          "position": "middle",
-          "institutions": [
-            "University of Helsinki"
-          ]
-        },
-        {
-          "id": "A5104617226",
-          "name": "Ibrahim Abousharabia",
-          "position": "middle",
-          "institutions": [
-            "Aalto University"
-          ]
-        },
-        {
-          "id": "A5040128613",
-          "name": "Marcel Kröger",
-          "position": "middle",
-          "institutions": [
-            "Aalto University"
-          ]
-        },
-        {
-          "id": "A5084312460",
-          "name": "Takeshi Fukuma",
-          "position": "middle",
-          "institutions": [
-            "Kanazawa University",
-            "Life Science Institute"
-          ]
-        },
-        {
-          "id": "A5042442015",
-          "name": "Eero Kontturi",
-          "position": "last",
-          "institutions": [
-            "Aalto University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10610",
-          "name": "Advanced Cellulose Research Studies",
-          "score": 0.5878999829292297
-        },
-        {
-          "id": "T10488",
-          "name": "Nanocomposite Films for Food Packaging",
-          "score": 0.3140000104904175
-        },
-        {
-          "id": "T12683",
-          "name": "Studies on Chitinases and Chitosanases",
-          "score": 0.012600000016391277
-        }
-      ],
-      "keywords": [
-        {
-          "name": "chitin nanocrystals",
-          "score": 1.0
-        },
-        {
-          "name": "deacetylation",
-          "score": 0.8669999837875366
-        },
-        {
-          "name": "surface defects",
-          "score": 0.8999999761581421
-        },
-        {
-          "name": "3D atomic force microscopy",
-          "score": 0.8809999823570251
-        },
-        {
-          "name": "surface hydration",
-          "score": 0.5350000262260437
-        },
-        {
-          "name": "interfacial water",
-          "score": 0.777999997138977
-        },
-        {
-          "name": "cellulose nanocrystals",
-          "score": 0.8299999833106995
-        },
-        {
-          "name": "defect engineering",
-          "score": 0.6549999713897705
-        }
-      ],
-      "abstract": "Precise defect engineering of crystalline nanomaterials is a mature field in solid-state chemistry. However, extending this control to biopolymer nanocrystals isolated top-down, such as chitin and cellulose nanocrystals, has been limited by an analytical gap. Ensembleaveraged and dry-state characterization tools cannot resolve the surface structure of these soft crystals. Consequently, the relationship between chemical processing and localized lattice disruptions remains largely unmapped, although these surface features govern colloidal behavior, assembly and adhesion. These materials also need scalable and sustainable isolation routes to move beyond the laboratory. This study combines such a route with high-resolution imaging. First, we report an efficient method to isolate chitin nanocrystals (ChNCs) at room temperature by pressurized hydrogen chloride gas hydrolysis. This approach gives yields above 90% with minimal water consumption. We then use surface-confined deacetylation as a posttreatment to tune the surface chemistry. To observe surface alteration introduced by deacetylation without the artifacts of conventional tools, we used in situ high-resolution atomic force microscopy (HR-AFM) in liquid. At sub-molecular resolution, the HR-AFM images revealed that extended deacetylation causes surface chains to peel off at discrete sites along the crystals. Three-dimensional AFM (3D-AFM) further revealed how the interfacial water responds to these changes. Ordered surfaces carried layered water that followed the chain structure, whereas regions with mobile, partly detached chains showed a diffuse, disordered hydration layer. This work provides molecular-level insight that connects bulk processing conditions with surface structure and hydration, and can guide the design of sustainable nanomaterial building blocks for targeted applications.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: hydration layer, surface hydration, atomic force microscopy, AFM; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252871687"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252630289",
-      "openalex_id": "W7252630289",
-      "doi": "https://doi.org/10.1002/smll.77190",
-      "title": "Molecular Hydroxyl‐Wall Regulation of Water Hydrogen‐Bond Networks Toward Stable Zinc Metal Anodes",
-      "publication_date": "2026-12-15",
+      "id": "https://openalex.org/W7252984962",
+      "openalex_id": "W7252984962",
+      "doi": "https://doi.org/10.1021/jacs.6c18779",
+      "title": "Nanoconfinement Redefines Oxygen Solvation in Water",
+      "publication_date": "2026-12-19",
       "publication_year": 2026,
       "type": "article",
-      "source": "Small",
-      "url": "https://doi.org/10.1002/smll.77190",
-      "score": 10.0,
+      "source": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c18779",
+      "score": 12.0,
       "score_components": {
         "tracked_author": 0,
         "high": 6,
-        "medium": 1,
+        "medium": 3,
         "exclusion": 0,
         "query": 1.0,
         "recency": 2.0,
-        "total": 10.0
+        "total": 12.0
       },
       "matched_high": [
-        "interfacial water",
-        "Grotthuss"
+        "confined water",
+        "nanochannel"
       ],
       "matched_medium": [
-        "hydrogen-bond network"
+        "hydrogen bond",
+        "hydrogen-bond network",
+        "nanopore"
       ],
       "matched_exclusion": [],
       "matched_queries": [
-        "interfacial water"
+        "confined water"
       ],
       "routes": [
         "topic"
@@ -259,251 +90,59 @@
       "tracked_authors": [],
       "authors": [
         {
-          "id": "A5169426902",
-          "name": "Yuan Gao",
+          "id": "A5101492723",
+          "name": "Ziyao Liu",
           "position": "first",
           "institutions": [
-            "Xiangtan University"
+            "Nanjing University"
           ]
         },
         {
-          "id": "A5158058856",
-          "name": "Chenyi Cao",
+          "id": "A5039148009",
+          "name": "Wanyi Fu",
           "position": "middle",
           "institutions": [
-            "Xiangtan University"
+            "Nanjing University"
           ]
         },
         {
-          "id": "A5107770760",
-          "name": "Bin Xie",
+          "id": "A5125488785",
+          "name": "G. S. Huang",
           "position": "middle",
           "institutions": [
-            "Sichuan University"
+            "University of Science and Technology of China"
           ]
         },
         {
-          "id": "A5169375510",
-          "name": "Jijie Luo",
+          "id": "A5100330900",
+          "name": "Hongjun Zhang",
           "position": "middle",
           "institutions": [
-            "Xiangtan University"
+            "University of Science and Technology of China"
           ]
         },
         {
-          "id": "A5086384929",
-          "name": "Tian Xianzhao",
+          "id": "A5052226698",
+          "name": "Wei Li",
           "position": "middle",
           "institutions": [
-            "Xiangtan University"
+            "Nanjing University"
           ]
         },
         {
-          "id": "A5169419655",
-          "name": "Chaoqi Yi",
+          "id": "A5085696768",
+          "name": "Lizhe Liu",
           "position": "middle",
           "institutions": [
-            "Xiangtan University"
+            "Nanjing University"
           ]
         },
         {
-          "id": "A5071861834",
-          "name": "Hong Chuan Fu",
-          "position": "middle",
-          "institutions": [
-            "Education University of Hong Kong"
-          ]
-        },
-        {
-          "id": "A5063111573",
-          "name": "Changyan Zhu",
-          "position": "middle",
-          "institutions": [
-            "Northeast Normal University"
-          ]
-        },
-        {
-          "id": "A5100709030",
-          "name": "Jingxin Zhao",
-          "position": "middle",
-          "institutions": [
-            "Nankai University",
-            "Education University of Hong Kong",
-            "Xiangtan University"
-          ]
-        },
-        {
-          "id": "A5051433789",
-          "name": "Bingang Xu",
+          "id": "A5088809937",
+          "name": "Bingcai Pan",
           "position": "last",
           "institutions": [
-            "Hong Kong Polytechnic University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T11690",
-          "name": "Aqueous and Flow Batteries",
-          "score": 1.0
-        },
-        {
-          "id": "T10090",
-          "name": "ZnO doping and properties",
-          "score": 0.0
-        },
-        {
-          "id": "T10281",
-          "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
-          "score": 0.0
-        }
-      ],
-      "keywords": [
-        {
-          "name": "aqueous zinc-ion batteries",
-          "score": 0.9950000047683716
-        },
-        {
-          "name": "zinc anode",
-          "score": 0.8119999766349792
-        },
-        {
-          "name": "water hydrogen-bond network",
-          "score": 0.8330000042915344
-        },
-        {
-          "name": "stachyose",
-          "score": 0.9860000014305115
-        },
-        {
-          "name": "electrolyte additives",
-          "score": 0.8009999990463257
-        },
-        {
-          "name": "Zn2+ solvation",
-          "score": 0.8939999938011169
-        },
-        {
-          "name": "Coulombic efficiency",
-          "score": 0.7260000109672546
-        }
-      ],
-      "abstract": "Aqueous zinc-ion batteries (AZIBs) hold significant promise for large-scale energy storage. Nevertheless, the interconnected water hydrogen-bond network concurrently expedites proton transfer, parasitic reactions, and the degradation of the Zn anode. Herein, we propose a molecular regulation strategy based on a \"hydroxyl-wall effect\" by introducing a low concentration of natural polyhydroxy tetrasaccharide stachyose (SHY) into Zn electrolytes. Benefiting from its rigid glycosidic scaffold and densely distributed hydroxyl groups, SHY establishes localized SHY-H2O hydrogen-bond domains that reconstruct water connectivity and restrict long-range proton-relay pathways both Grotthuss hopping and vehicle-assisted transport. Meanwhile, the hydroxyl and glycosidic oxygen sites in SHY participate in Zn2+ coordination and preferentially adsorb onto the Zn surface, enabling coupled regulation of Zn2+ solvation, interfacial water activity, and Zn deposition behavior. Benefit from this, the Zn||Cu cell attains an average Coulombic efficiency of 99.67% over 1700 cycles. In the meantime, the Zn||Zn symmetric cell operates stably for more than 5300 h at 1 mA cm-2 and 1 mAh cm-2. The assembled Zn//V2O5 full cell retains 80.2% of its capacity after 2000 cycles at 5 A g-1. This work formulates a molecular-level hydrogen-bond engineering strategy for stabilizing zinc anode interfaces and offers new design principles for constructing durable and reliable aqueous energy-storage systems.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water, Grotthuss; medium-priority keywords: hydrogen-bond network; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252630289"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252940625",
-      "openalex_id": "W7252940625",
-      "doi": "https://doi.org/10.1021/acs.nanolett.6c04962",
-      "title": "Rare-Earth-Ion Transport in Metallic and Semiconducting Carbon Nanotube Porins",
-      "publication_date": "2026-12-18",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Nano Letters",
-      "url": "https://doi.org/10.1021/acs.nanolett.6c04962",
-      "score": 9.0,
-      "score_components": {
-        "tracked_author": 2,
-        "high": 3,
-        "medium": 2,
-        "exclusion": 0,
-        "query": 0.0,
-        "recency": 2.0,
-        "total": 9.0
-      },
-      "matched_high": [
-        "nanochannel"
-      ],
-      "matched_medium": [
-        "nanopore",
-        "ion transport"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [],
-      "routes": [
-        "seed"
-      ],
-      "tracked_authors": [
-        "Aleksandr Noy"
-      ],
-      "authors": [
-        {
-          "id": "A5109738823",
-          "name": "Jobaer Abdullah",
-          "position": "first",
-          "institutions": [
-            "Lawrence Livermore National Laboratory",
-            "University of California, Merced"
-          ]
-        },
-        {
-          "id": "A5041159764",
-          "name": "Paula Abufager",
-          "position": "middle",
-          "institutions": [
-            "Consejo Nacional de Investigaciones Científicas y Técnicas",
-            "National University of Rosario"
-          ]
-        },
-        {
-          "id": "A5040089288",
-          "name": "Romain Réocreux",
-          "position": "middle",
-          "institutions": [
-            "Centre National de la Recherche Scientifique",
-            "Université Paris Cité",
-            "Université Paris Sciences et Lettres",
-            "Sorbonne Université"
-          ]
-        },
-        {
-          "id": "A5064503231",
-          "name": "Yu‐Hao Li",
-          "position": "middle",
-          "institutions": [
-            "Lawrence Livermore National Laboratory"
-          ]
-        },
-        {
-          "id": "A5100612937",
-          "name": "Yu Chen",
-          "position": "middle",
-          "institutions": [
-            "Lawrence Livermore National Laboratory"
-          ]
-        },
-        {
-          "id": "A5006222293",
-          "name": "Tuan Anh Pham",
-          "position": "middle",
-          "institutions": [
-            "Lawrence Livermore National Laboratory"
-          ]
-        },
-        {
-          "id": "A5027388818",
-          "name": "Marie‐Laure Bocquet",
-          "position": "middle",
-          "institutions": [
-            "Centre National de la Recherche Scientifique",
-            "Université Paris Cité",
-            "Université Paris Sciences et Lettres",
-            "Sorbonne Université"
-          ]
-        },
-        {
-          "id": "A5031208437",
-          "name": "Aleksandr Noy",
-          "position": "last",
-          "institutions": [
-            "Lawrence Livermore National Laboratory",
-            "University of California, Merced"
+            "Nanjing University"
           ]
         }
       ],
@@ -511,231 +150,86 @@
         {
           "id": "T11582",
           "name": "Nanopore and Nanochannel Transport Studies",
-          "score": 0.9990000128746033
+          "score": 0.6259999871253967
         },
         {
-          "id": "T10074",
-          "name": "Carbon Nanotubes in Composites",
-          "score": 0.00039999998989515007
+          "id": "T14488",
+          "name": "Chemical and Physical Studies",
+          "score": 0.21240000426769257
         },
         {
-          "id": "T11091",
-          "name": "Extraction and Separation Processes",
-          "score": 9.999999747378752e-05
+          "id": "T11177",
+          "name": "Spectroscopy and Quantum Chemical Studies",
+          "score": 0.024900000542402267
         }
       ],
       "keywords": [
         {
-          "name": "rare-earth ions",
-          "score": 0.8679999709129333
+          "name": "oxygen solubility",
+          "score": 0.9670000076293945
         },
         {
-          "name": "ion transport",
-          "score": 0.7609999775886536
+          "name": "nanoconfinement",
+          "score": 0.8709999918937683
         },
         {
-          "name": "semiconducting carbon nanotubes",
-          "score": 0.9150000214576721
+          "name": "confined water",
+          "score": 0.9810000061988831
         },
         {
-          "name": "ion selectivity",
-          "score": 0.7400000095367432
-        },
-        {
-          "name": "nanotube electronic structure",
-          "score": 0.6729999780654907
-        },
-        {
-          "name": "rare earth separation",
-          "score": 0.6890000104904175
-        },
-        {
-          "name": "alkaline pH",
-          "score": 0.5580000281333923
-        }
-      ],
-      "abstract": "Rare-earth elements (REE) have been powering the key technologies shaping modern society, yet their production and availability remain severely constrained by the lack of clean and efficient separation approaches. In this work, we investigated the selectivity and efficiency of REE ions transport through the pores of metallic and semiconducting sub-1-nm-diameter carbon nanotube porins (CNTPs). We report that, under mildly alkaline pH conditions, REE ions enter these extremely narrow pores and translocate through them as a monovalent dihydroxido complex,REE(OH)2+ with transport rates comparable to those of K+ ions. CNTPs channels also exhibited statistically significant differential selectivity between different REE ions. Surprisingly, semiconducting CNTP channels translocate REE ions consistently faster than the metallic CNTPs of the same diameter. Density functional theory (DFT) simulations traced the observed REE selectivity patterns to the electronic structure of the confining nanotube walls.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: nanochannel; medium-priority keywords: nanopore, ion transport; tracked author(s): Aleksandr Noy; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252940625"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252687744",
-      "openalex_id": "W7252687744",
-      "doi": "https://doi.org/10.1021/acssuschemeng.6c08841",
-      "title": "Fe-Modulated Interfacial Environment in Plasma-Synthesized Ru/Fe Dual Single-Atom Catalysts for Boosted Alkaline Hydrogen Evolution",
-      "publication_date": "2026-12-17",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "ACS Sustainable Chemistry & Engineering",
-      "url": "https://doi.org/10.1021/acssuschemeng.6c08841",
-      "score": 9.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 3,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 9.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "hydrogen bond",
-        "hydrogen-bond network",
-        "graphene"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5100746673",
-          "name": "Dai Zhang",
-          "position": "first",
-          "institutions": [
-            "Donghua University"
-          ]
-        },
-        {
-          "id": "A5108976047",
-          "name": "Shiting Ou",
-          "position": "middle",
-          "institutions": [
-            "Xinjiang University"
-          ]
-        },
-        {
-          "id": "A5110323745",
-          "name": "Haishui Xu",
-          "position": "middle",
-          "institutions": [
-            "Donghua University"
-          ]
-        },
-        {
-          "id": "A5018099469",
-          "name": "Xijiang Chang",
-          "position": "last",
-          "institutions": [
-            "Donghua University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10030",
-          "name": "Electrocatalysts for Energy Conversion",
-          "score": 0.9994999766349792
-        },
-        {
-          "id": "T12112",
-          "name": "Ammonia Synthesis and Nitrogen Reduction",
-          "score": 0.0
-        },
-        {
-          "id": "T10811",
-          "name": "Hydrogen Storage and Materials",
-          "score": 0.0
-        }
-      ],
-      "keywords": [
-        {
-          "name": "alkaline hydrogen evolution reaction",
-          "score": 0.9190000295639038
-        },
-        {
-          "name": "single-atom catalysts",
-          "score": 0.9350000023841858
-        },
-        {
-          "name": "ruthenium single atoms",
-          "score": 0.7940000295639038
-        },
-        {
-          "name": "iron single atoms",
-          "score": 0.906000018119812
-        },
-        {
-          "name": "nitrogen-doped reduced graphene oxide",
-          "score": 0.8960000276565552
-        },
-        {
-          "name": "plasma synthesis",
-          "score": 0.9399999976158142
-        },
-        {
-          "name": "interfacial water",
-          "score": 0.7390000224113464
+          "name": "mesoporous silica",
+          "score": 0.9079999923706055
         },
         {
           "name": "hydrogen bond network",
-          "score": 0.7279999852180481
+          "score": 0.847000002861023
         },
         {
-          "name": "water dissociation",
-          "score": 0.8840000033378601
+          "name": "Henry's law",
+          "score": 0.6679999828338623
         },
         {
-          "name": "hydrogen adsorption free energy",
-          "score": 0.8870000243186951
-        },
-        {
-          "name": "electrocatalyst stability",
-          "score": 0.7950000166893005
+          "name": "free energy",
+          "score": 0.4180000126361847
         }
       ],
-      "abstract": "Sluggish water dissociation remains the main obstacle to efficient and durable alkaline hydrogen evolution reaction (HER). Herein, we report a plasma-assisted synthesis of ruthenium and iron single atoms anchored on nitrogen-doped reduced graphene oxide (RuFe-SA/NGO). Spherical aberration-corrected scanning transmission electron microscopy and X-ray absorption spectroscopy confirm the atomic dispersion of both Ru and Fe species. The introduction of Fe single atoms markedly tailors the catalytic interfacial environment: in situ electrochemical Raman spectroscopy reveals that Fe doping enriches the population of 1H-down interfacial water molecules and weakens hydrogen-bond networks, which facilitates the rate-determining water dissociation step. Density functional theory calculations demonstrate that Fe modulation reduces the activation energy (Ea) for water dissociation and optimizes the hydrogen adsorption free energy, thereby accelerating the overall HER kinetics. As a result, the optimized RuFe-SA/NGO catalyst delivers decent HER performance with an overpotential of 106 mV at a current density of 10 mA cm−2 and long-term stability exceeding 100 h at 100 mA cm−2. This work not only provides a viable catalyst for alkaline HER but also establishes a generalizable strategy for tuning the interfacial environment of single-atom catalysts, offering insights into the rational design of advanced energy conversion materials.",
+      "abstract": "Oxygen solubility in water is conventionally regarded as an intrinsic property of bulk water, limited by the energetic cost of accommodating nonpolar O2 within water's cohesive hydrogen-bonded network. Yet in natural and engineered systems, water is ubiquitously confined within nanopores, where its structure and properties differ from those of bulk water, leaving the intrinsic O2 solvation behavior of confined water unresolved. Here we demonstrate that nanoconfinement redefines the oxygen solvation thermodynamics of water. At 20 °C and 0.21 atm O2, oxygen solubility in water confined within 2.1 nm hydrophilic mesoporous silica reaches 456 mg L-1, approximately 50 times the bulk-water value predicted by Henry's law (9.1 mg L-1). Spectroscopic analyses and molecular dynamics simulations reveal that nanoconfinement reorganizes the hydrogen-bond network, weakens water-water cohesion, and lowers the free-energy cost of forming cavities for O2 accommodation. These findings establish oxygen solubility as a solvent-state-dependent property that can be modulated through nanoconfinement, rather than a fixed thermodynamic characteristic of bulk water. This work offers a conceptual framework for understanding oxygen-dependent processes in nanoscale environments across geochemistry, energy conversion, and aerobic ecosystems.",
       "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: hydrogen bond, hydrogen-bond network, graphene; topic queries: interfacial water; recent publication (within 30 days).",
+      "evidence": "high-priority keywords: confined water, nanochannel; medium-priority keywords: hydrogen bond, hydrogen-bond network, nanopore; topic queries: confined water; recent publication (within 30 days).",
       "reported_weekly": true,
       "reported_issue": true,
       "alternate_ids": [
-        "https://openalex.org/W7252687744"
+        "https://openalex.org/W7252984962"
       ]
     },
     {
-      "id": "https://openalex.org/W7252553396",
-      "openalex_id": "W7252553396",
-      "doi": "https://doi.org/10.1007/s00894-026-07105-8",
-      "title": "Dual role of graphene and graphene oxide at C-S-H nanopore interfaces: destabilizing preformed confined ice while anchoring interfacial water",
-      "publication_date": "2026-12-16",
+      "id": "https://openalex.org/W7160524238",
+      "openalex_id": "W7160524238",
+      "doi": "https://doi.org/10.1016/j.chemphys.2026.113644",
+      "title": "Structure-dependent anisotropic terahertz heating and isotope effects in two-dimensional ice with a nonpolarizable flexible water model",
+      "publication_date": "2026-12-01",
       "publication_year": 2026,
       "type": "article",
-      "source": "Journal of Molecular Modeling",
-      "url": "https://doi.org/10.1007/s00894-026-07105-8",
+      "source": "Chemical Physics",
+      "url": "https://doi.org/10.1016/j.chemphys.2026.113644",
       "score": 9.0,
       "score_components": {
         "tracked_author": 0,
-        "high": 3,
-        "medium": 3,
+        "high": 6,
+        "medium": 0,
         "exclusion": 0,
         "query": 1.0,
         "recency": 2.0,
         "total": 9.0
       },
       "matched_high": [
+        "confined water",
         "interfacial water"
       ],
-      "matched_medium": [
-        "hydrogen bond",
-        "nanopore",
-        "graphene"
-      ],
+      "matched_medium": [],
       "matched_exclusion": [],
       "matched_queries": [
-        "interfacial water"
+        "confined water"
       ],
       "routes": [
         "topic"
@@ -743,27 +237,43 @@
       "tracked_authors": [],
       "authors": [
         {
-          "id": "A5169375555",
-          "name": "Jing Xu",
+          "id": "A5135587056",
+          "name": "Yu-Ying Zhang",
           "position": "first",
           "institutions": [
-            "Taishan College of Science & Technology"
+            "Hunan University of Science and Technology"
           ]
         },
         {
-          "id": "A5136517347",
-          "name": "Yulei Qi",
+          "id": "A5135607141",
+          "name": "Wei Shen",
           "position": "middle",
           "institutions": [
-            "Shandong Agricultural University"
+            "Hunan University of Science and Technology"
           ]
         },
         {
-          "id": "A5072180989",
-          "name": "Hang Yin",
+          "id": "A5135627332",
+          "name": "Zhi-Jun Ma",
+          "position": "middle",
+          "institutions": [
+            "Hunan University of Science and Technology"
+          ]
+        },
+        {
+          "id": "A5135603530",
+          "name": "Zhen-Yan Lu",
+          "position": "middle",
+          "institutions": [
+            "Hunan University of Science and Technology"
+          ]
+        },
+        {
+          "id": "A5083692659",
+          "name": "Rong-Yao Yang",
           "position": "last",
           "institutions": [
-            "Shandong Agricultural University"
+            "Hunan University of Science and Technology"
           ]
         }
       ],
@@ -771,2548 +281,100 @@
         {
           "id": "T12202",
           "name": "nanoparticles nucleation surface interactions",
-          "score": 0.5356000065803528
-        },
-        {
-          "id": "T10033",
-          "name": "Concrete and Cement Materials Research",
-          "score": 0.15410000085830688
-        },
-        {
-          "id": "T12696",
-          "name": "Icing and De-icing Technologies",
-          "score": 0.07720000296831131
-        }
-      ],
-      "keywords": [
-        {
-          "name": "graphene",
-          "score": 0.972000002861023
-        },
-        {
-          "name": "graphene oxide",
-          "score": 0.9990000128746033
-        },
-        {
-          "name": "calcium silicate hydrate",
-          "score": 0.9490000009536743
-        },
-        {
-          "name": "nanopores",
-          "score": 0.6859999895095825
-        },
-        {
-          "name": "freeze-thaw performance",
-          "score": 0.7379999756813049
-        },
-        {
-          "name": "interfacial water",
-          "score": 0.9240000247955322
-        },
-        {
-          "name": "hydrogen bonding",
-          "score": 0.800000011920929
-        },
-        {
-          "name": "interfacial mobility",
-          "score": 0.6320000290870667
-        },
-        {
-          "name": "shear slip",
-          "score": 0.7940000295639038
-        },
-        {
-          "name": "multilayer graphene",
-          "score": 0.7730000019073486
-        },
-        {
-          "name": "ice nucleation",
-          "score": 0.5979999899864197
-        },
-        {
-          "name": "cementitious materials",
-          "score": 0.5609999895095825
-        },
-        {
-          "name": "activation energy",
-          "score": 0.38100001215934753
-        }
-      ],
-      "abstract": "",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: hydrogen bond, nanopore, graphene; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252553396"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252936510",
-      "openalex_id": "W7252936510",
-      "doi": "https://doi.org/10.1021/acsapm.6c03562",
-      "title": "Self-Standing Covalent Organic Framework Membranes with Asymmetric Wettability and Tailored Pore Microenvironment for Solar Water Evaporation",
-      "publication_date": "2026-12-18",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "ACS Applied Polymer Materials",
-      "url": "https://doi.org/10.1021/acsapm.6c03562",
-      "score": 7.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 1,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 7.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "water interface"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5048803681",
-          "name": "Hongmei Li",
-          "position": "first",
-          "institutions": [
-            "Kashi University"
-          ]
-        },
-        {
-          "id": "A5002619066",
-          "name": "Yangyang Guo",
-          "position": "middle",
-          "institutions": [
-            "Xinjiang University"
-          ]
-        },
-        {
-          "id": "A5094221448",
-          "name": "Qitao Long",
-          "position": "middle",
-          "institutions": [
-            "Kashi University"
-          ]
-        },
-        {
-          "id": "A5163081910",
-          "name": "Zhiyu Cheng",
-          "position": "middle",
-          "institutions": [
-            "Kashi University"
-          ]
-        },
-        {
-          "id": "A5107945921",
-          "name": "Weixiong Dong",
-          "position": "middle",
-          "institutions": [
-            "Kashi University",
-            "Xinjiang University"
-          ]
-        },
-        {
-          "id": "A5101359849",
-          "name": "Shuping Jia",
-          "position": "last",
-          "institutions": [
-            "Kashi University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T12008",
-          "name": "Solar-Powered Water Purification Methods",
-          "score": 0.9336000084877014
-        },
-        {
-          "id": "T12038",
-          "name": "Covalent Organic Framework Applications",
-          "score": 0.06360000371932983
-        },
-        {
-          "id": "T10313",
-          "name": "Surface Modification and Superhydrophobicity",
-          "score": 0.000699999975040555
-        }
-      ],
-      "keywords": [
-        {
-          "name": "covalent organic framework membranes",
-          "score": 0.8880000114440918
-        },
-        {
-          "name": "solar water evaporation",
-          "score": 0.9520000219345093
-        },
-        {
-          "name": "asymmetric wettability",
-          "score": 0.9470000267028809
-        },
-        {
-          "name": "photothermal conversion",
-          "score": 0.7829999923706055
-        },
-        {
-          "name": "pore engineering",
-          "score": 0.5730000138282776
-        },
-        {
-          "name": "hierarchical porous structure",
-          "score": 0.5249999761581421
-        },
-        {
-          "name": "free-standing films",
-          "score": 0.6970000267028809
-        },
-        {
-          "name": "evaporation enthalpy",
-          "score": 0.6869999766349792
-        },
-        {
-          "name": "visible light absorption",
-          "score": 0.6949999928474426
-        },
-        {
-          "name": "directional water transport",
-          "score": 0.6480000019073486
-        }
-      ],
-      "abstract": "Solar-driven interfacial water evaporation offers a green and sustainable strategy to alleviate global freshwater shortages. However, existing photothermal materials still suffer from suboptimal light absorption, water transport, and energy utilization efficiency. Herein, three self-supporting covalent organic framework (COF) films were designed and synthesized via in situ polycondensation at the oil–water interface. These films were coassembled from an azo-functionalized photoresponsive amine monomer (Azo-OH-NH2) and three distinct aldehyde monomers (2,5-dihydroxyterephthalaldehyde (DHTP), 2,3-dihydroxyterephthalaldehyde (DHBD), and terephthalaldehyde (TPA)). The resulting COF films feature ordered hierarchical pores, high-density azo groups, and a Janus-type amphiphilic structure. By systematically tuning the number and relative positions of intrapore hydroxyl groups, the internal hydrophilic–hydrophobic microenvironment was precisely regulated. This regulation effectively balances the competition between capillary water supply and interfacial water escape, thereby lowering the water evaporation enthalpy while ensuring continuous water replenishment. Without any substrates or postmodifications, the optimized Azo-DHBD-COF film achieves an exceptional evaporation rate of 2.96 kg·m–2·h–1 and an energy conversion efficiency of 96% under 1 sun illumination, outperforming most reported COF-based evaporation systems. This excellent performance is primarily attributed to the reduced water evaporation enthalpy enabled by the intrapore amphiphilic microenvironment, enhanced visible light absorption and efficient photothermal conversion driven by azo photosensitizers, and directional water transport facilitated by the Janus structure. This work presents a pore-engineering strategy for designing highly efficient solar evaporation materials.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: water interface; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252936510"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252671682",
-      "openalex_id": "W7252671682",
-      "doi": "https://doi.org/10.1021/acsnano.6c15961",
-      "title": "Ligand-Field Modulation of Cation Desolvation for Robust Vanadate-Based Aqueous Multivalent-Ion Batteries",
-      "publication_date": "2026-12-17",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "ACS Nano",
-      "url": "https://doi.org/10.1021/acsnano.6c15961",
-      "score": 7.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 1,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 7.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "electric double layer"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5111711070",
-          "name": "Zhao Xu",
-          "position": "first",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5169498417",
-          "name": "Zhiqiang Fu",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5169437025",
-          "name": "Guobin Zhang",
-          "position": "middle",
-          "institutions": [
-            "Shenzhen Technology University"
-          ]
-        },
-        {
-          "id": "A5028276475",
-          "name": "Yang Lu",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5074299894",
-          "name": "Wanwisa Limphirat",
-          "position": "middle",
-          "institutions": [
-            "Synchrotron Light Research Institute"
-          ]
-        },
-        {
-          "id": "A5027541982",
-          "name": "Weiliang Zhou",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5101069715",
-          "name": "Li Ji",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5007878446",
-          "name": "Yan‐Bing He",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5100705571",
-          "name": "Baohua Li",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5050944748",
-          "name": "Feiyu Kang",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5023799328",
-          "name": "Lele Peng",
-          "position": "last",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T11690",
-          "name": "Aqueous and Flow Batteries",
-          "score": 1.0
-        },
-        {
-          "id": "T10018",
-          "name": "Lithium- and Sodium-Ion Battery Electrodes",
-          "score": 0.0
-        },
-        {
-          "id": "T10281",
-          "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
-          "score": 0.0
-        }
-      ],
-      "keywords": [
-        {
-          "name": "vanadate",
-          "score": 0.8069999814033508
-        },
-        {
-          "name": "urea",
-          "score": 0.6919999718666077
-        },
-        {
-          "name": "acetamide",
-          "score": 0.9660000205039978
-        },
-        {
-          "name": "interfacial water",
-          "score": 0.8169999718666077
-        },
-        {
-          "name": "electric double layer",
-          "score": 0.8899999856948853
-        },
-        {
-          "name": "calcium-ion batteries",
-          "score": 0.9100000262260437
-        },
-        {
-          "name": "sodium vanadate",
-          "score": 0.8870000243186951
-        },
-        {
-          "name": "electrolyte design",
-          "score": 0.6480000019073486
-        },
-        {
-          "name": "hydrophobic barrier",
-          "score": 0.7009999752044678
-        },
-        {
-          "name": "cycling stability",
-          "score": 0.550000011920929
-        },
-        {
-          "name": "wide temperature range operation",
-          "score": 0.7630000114440918
-        },
-        {
-          "name": "magnesium batteries",
-          "score": 0.8180000185966492
-        },
-        {
-          "name": "zinc batteries",
-          "score": 0.9990000128746033
-        }
-      ],
-      "abstract": "Vanadate materials offer exceptional promise for aqueous multivalent metal-ion batteries (MMIBs) but suffer from interfacial water with high activity at the electrode-electrolyte interface. Herein, we report a ligand-field-modulation strategy by using the selected ligands (urea vs acetamide) to precisely optimize the cation desolvation structure and modulate interfacial water environments across the electric double layer, thereby protecting the structures of vanadate and achieving long-term robust aqueous MMIBs. Using calcium-ion batteries as a model, urea's dual p-π conjugation forms a rigid Ca2+ solvation shell that hinders desolvation. In contrast, methyl-functionalized acetamide, with a single p-π system, creates a loose solvation structure enabling fast desolvation and charge transfer. Moreover, its outward-oriented methyl groups may form a hydrophobic barrier, further reducing interfacial water accessibility and activity, and stabilizing the vanadate skeleton. Consequently, the optimized electrolyte enables the NaVO half-cell with ultralow decay (∼0.01% per cycle) over 2000 cycles at 1 A g-1 and wide-temperature operation (-20 to 60 °C). In addition, a full NaVO||CuHCF cell exhibits a high voltage plateau and a decay rate of ∼0.01% per cycle over 4000 cycles. This strategy also demonstrates successful extension in Mg/Zn batteries, establishing ligand-field solvation control as a universal design principle for robust vanadate-based aqueous MMIBs.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: electric double layer; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252671682"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252947174",
-      "openalex_id": "W7252947174",
-      "doi": "https://doi.org/10.1002/adma.76158",
-      "title": "Electrocatalytic Purification of Crude Ethylene Enables Direct Synthesis of Photodegradable Polyethylenes",
-      "publication_date": "2026-12-17",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Advanced Materials",
-      "url": "https://doi.org/10.1002/adma.76158",
-      "score": 7.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 1,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 7.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "hydrogen bond"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5169576359",
-          "name": "Zhibo Yao",
-          "position": "first",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5169620263",
-          "name": "Han Yin",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University",
-            "Soochow University",
-            "Collaborative Innovation Center of Suzhou Nano Science and Technology"
-          ]
-        },
-        {
-          "id": "A5006812397",
-          "name": "Chao Yang",
-          "position": "middle",
-          "institutions": [
-            "National University of Singapore"
-          ]
-        },
-        {
-          "id": "A5040411816",
-          "name": "Fulin Zhou",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5069670086",
-          "name": "Ning Sun",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5169608912",
-          "name": "Yiyan Wang",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5100660887",
-          "name": "Pengyu Liu",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5102861977",
-          "name": "Haojie Dai",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5100296158",
-          "name": "Wen Zhong",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5169545417",
-          "name": "Xi Wang",
-          "position": "middle",
-          "institutions": [
-            "Tianjin University",
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5032652013",
-          "name": "Huamin Li",
-          "position": "middle",
-          "institutions": [
-            "Tianjin University",
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5169635166",
-          "name": "Qiang Zhang",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5027055203",
-          "name": "Hanqi Liu",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5077003796",
-          "name": "Hongyan Liang",
-          "position": "middle",
-          "institutions": [
-            "Tianjin University"
-          ]
-        },
-        {
-          "id": "A5084564396",
-          "name": "Jianmei Lu",
-          "position": "middle",
-          "institutions": [
-            "Soochow University",
-            "Collaborative Innovation Center of Suzhou Nano Science and Technology"
-          ]
-        },
-        {
-          "id": "A5016632776",
-          "name": "Shan Tang",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5023196725",
-          "name": "Pengfei Ou",
-          "position": "middle",
-          "institutions": [
-            "National University of Singapore"
-          ]
-        },
-        {
-          "id": "A5058987912",
-          "name": "Yongfeng Zhou",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5100361799",
-          "name": "Jun Li",
-          "position": "last",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10030",
-          "name": "Electrocatalysts for Energy Conversion",
-          "score": 0.34940001368522644
-        },
-        {
-          "id": "T10092",
-          "name": "Organometallic Complex Synthesis and Catalysis",
-          "score": 0.10209999978542328
-        },
-        {
-          "id": "T11784",
-          "name": "CO2 Reduction Techniques and Catalysts",
-          "score": 0.10109999775886536
-        }
-      ],
-      "keywords": [
-        {
-          "name": "acetylene removal",
-          "score": 0.9649999737739563
-        },
-        {
-          "name": "fluorinated polymers",
-          "score": 0.5440000295639038
-        },
-        {
-          "name": "heterojunction catalysts",
-          "score": 0.7080000042915344
-        },
-        {
-          "name": "interfacial water structure",
-          "score": 0.9670000076293945
-        },
-        {
-          "name": "hydrogen bond network",
-          "score": 0.746999979019165
-        },
-        {
-          "name": "high molecular weight polyethylene",
-          "score": 0.6819999814033508
-        }
-      ],
-      "abstract": "The direct use of crude ethylene containing trace CO offers opportunities for the synthesis of photodegradable in-chain keto-functionalized polyethylenes. However, acetylene impurities poison polymerization catalysts. Electrochemical purification can remove acetylene, but conventional methods produce hydrogen-contaminated feed, inhibiting CO/ethylene copolymerization. Here, we overcome this limitation by engineering the interfacial water structure near electrocatalytic sites to selectively inhibit *H formation and accelerate acetylene conversion. This is achieved through a heterojunction design featuring a fluorinated polymer integrated with the catalyst. The combined hydrophobic backbone and fluorine-rich chains disrupt the interfacial hydrogen-bonding network, thereby promoting acetylene transport over water. This strategy enables a crude ethylene purification system with a >95% single-pass conversion efficiency for acetylene at a current density of -20 mA cm-2-representing a sevenfold increase in conversion rate over prior systems. The purified outlet stream enables the direct downstream non-alternating CO/ethylene copolymerization to incorporate a low density of isolated keto groups into the polyethylene backbone. The cascade process achieves high polymerization activities (up to 8.4 kg·mol-1·h-1) and yields high-molecular-weight polymers (up to 26.8 kg·mol-1), while imparting the target photodegradability.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: hydrogen bond; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252947174"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252603015",
-      "openalex_id": "W7252603015",
-      "doi": "https://doi.org/10.1002/ange-26-23726",
-      "title": "Ultramicroporous CoOOH With Electron‐Deficient Co Sites for Selective Oxygen Evolution in Alkaline Seawater",
-      "publication_date": "2026-12-16",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Angewandte Chemie",
-      "url": "https://doi.org/10.1002/ange-26-23726",
-      "score": 7.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 1,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 7.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "ion transport"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5113328193",
-          "name": "Xianzhu Luo",
-          "position": "first",
-          "institutions": [
-            "Hainan Medical University"
-          ]
-        },
-        {
-          "id": "A5065925844",
-          "name": "Xue Ping Wen",
-          "position": "middle",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        },
-        {
-          "id": "A5061662116",
-          "name": "Qiuxin Huang",
-          "position": "middle",
-          "institutions": [
-            "Hainan Medical University"
-          ]
-        },
-        {
-          "id": "A5100433007",
-          "name": "Dongxu Wang",
-          "position": "middle",
-          "institutions": [
-            "Heilongjiang University"
-          ]
-        },
-        {
-          "id": "A5100516043",
-          "name": "Tian Su",
-          "position": "middle",
-          "institutions": [
-            "Hainan Medical University"
-          ]
-        },
-        {
-          "id": "A5169425575",
-          "name": "Hua Lin",
-          "position": "middle",
-          "institutions": [
-            "Dalian University of Technology"
-          ]
-        },
-        {
-          "id": "A5005745218",
-          "name": "Fabiao Yu",
-          "position": "middle",
-          "institutions": [
-            "Hainan Medical University"
-          ]
-        },
-        {
-          "id": "A5107431793",
-          "name": "Hongshuai Cao",
-          "position": "last",
-          "institutions": [
-            "Shanghai Jiao Tong University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10030",
-          "name": "Electrocatalysts for Energy Conversion",
-          "score": 1.0
-        },
-        {
-          "id": "T11784",
-          "name": "CO2 Reduction Techniques and Catalysts",
-          "score": 0.0
-        },
-        {
-          "id": "T10210",
-          "name": "Advanced oxidation water treatment",
-          "score": 0.0
-        }
-      ],
-      "keywords": [
-        {
-          "name": "cobalt oxyhydroxide",
-          "score": 0.9179999828338623
-        },
-        {
-          "name": "ultramicroporous materials",
-          "score": 0.9110000133514404
-        },
-        {
-          "name": "oxygen evolution reaction",
-          "score": 0.9419999718666077
-        },
-        {
-          "name": "OH adsorption",
-          "score": 0.800000011920929
-        },
-        {
-          "name": "electrochemical reconstruction",
-          "score": 0.9120000004768372
-        },
-        {
-          "name": "anion exchange membrane water electrolyzer",
-          "score": 0.7860000133514404
-        },
-        {
-          "name": "pore confinement",
-          "score": 0.38600000739097595
-        },
-        {
-          "name": "interfacial water structure",
-          "score": 0.7910000085830688
-        },
-        {
-          "name": "isotopic labeling",
-          "score": 0.6899999976158142
-        }
-      ],
-      "abstract": "Achieving preferential OH- access to catalytic sites while suppressing Cl- interference remains a key challenge in alkaline seawater oxidation. In this study, we prepared ultramicroporous CoOOH (MP-CoOOH) featuring relatively electron-deficient surface Co species through electrochemical reconstruction followed by H2-plasma treatment. Experiments and calculations indicate that the modified Co environment favors OH- adsorption over Cl-, while ultramicropore confinement further regulates the ion transport and interfacial water structure. Together, these effects create a local environment enriched in OH- and depleted in Cl-. In situ spectroscopy, isotope labeling, and kinetic analysis support the formation of an O─O─containing intermediate and the involvement of OH- in the oxygen evolution reaction, consistent with a surface oxygen-coupling pathway. In pretreated natural seawater supplemented with 0.01 M NaOH, MP-CoOOH requires an overpotential of 193 mV at 10 mA cm-2 and operates for more than 1500 h at 100 mA cm-2. An anion-exchange membrane electrolyzer incorporating MP-CoOOH as the anode reaches 1.0 A cm-2 at 2.2 V and operates for 400 h. These findings provide a basis for coordinating pore structure and surface electronic properties to regulate seawater oxidation interfaces.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: ion transport; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252603015"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252542533",
-      "openalex_id": "W7252542533",
-      "doi": "https://doi.org/10.1002/adma.76088",
-      "title": "Hydrophobically Modified Hydrogels Accelerate Evaporation via an Entropic Driving Force",
-      "publication_date": "2026-12-16",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Advanced Materials",
-      "url": "https://doi.org/10.1002/adma.76088",
-      "score": 7.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 1,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 7.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "atomic force microscopy"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5169395002",
-          "name": "Jixian Wu",
-          "position": "first",
-          "institutions": [
-            "Hong Kong University of Science and Technology"
-          ]
-        },
-        {
-          "id": "A5029433987",
-          "name": "Jiawei Sun",
-          "position": "middle",
-          "institutions": [
-            "Hong Kong University of Science and Technology"
-          ]
-        },
-        {
-          "id": "A5169430110",
-          "name": "Yixiang Wang",
-          "position": "middle",
-          "institutions": [
-            "Hong Kong University of Science and Technology"
-          ]
-        },
-        {
-          "id": "A5169393105",
-          "name": "Jian Gao",
-          "position": "middle",
-          "institutions": [
-            "Hong Kong University of Science and Technology"
-          ]
-        },
-        {
-          "id": "A5052134134",
-          "name": "Xinxin Wei",
-          "position": "middle",
-          "institutions": [
-            "City University of Hong Kong"
-          ]
-        },
-        {
-          "id": "A5007762262",
-          "name": "Sai Kishore Ravi",
-          "position": "middle",
-          "institutions": [
-            "City University of Hong Kong"
-          ]
-        },
-        {
-          "id": "A5021207132",
-          "name": "Lu Shao",
-          "position": "middle",
-          "institutions": [
-            "Harbin Institute of Technology"
-          ]
-        },
-        {
-          "id": "A5087146007",
-          "name": "Alicia Kyoungjin An",
-          "position": "last",
-          "institutions": [
-            "Hong Kong University of Science and Technology"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10343",
-          "name": "Hydrogels: synthesis, properties, applications",
-          "score": 0.40310001373291016
-        },
-        {
-          "id": "T10313",
-          "name": "Surface Modification and Superhydrophobicity",
-          "score": 0.121799997985363
-        },
-        {
-          "id": "T11737",
-          "name": "Advanced Materials and Mechanics",
-          "score": 0.06459999829530716
-        }
-      ],
-      "keywords": [
-        {
-          "name": "interfacial water evaporation",
-          "score": 0.8840000033378601
-        },
-        {
-          "name": "evaporation rate enhancement",
-          "score": 0.7670000195503235
-        },
-        {
-          "name": "activation entropy",
-          "score": 0.8080000281333923
-        },
-        {
-          "name": "enthalpy-entropy compensation",
-          "score": 0.9800000190734863
-        },
-        {
-          "name": "hydrophobic side chains",
-          "score": 0.8240000009536743
-        },
-        {
-          "name": "water ordering",
-          "score": 0.6949999928474426
-        },
-        {
-          "name": "evaporation kinetics",
-          "score": 0.640999972820282
-        },
-        {
-          "name": "activation parameters",
-          "score": 0.5440000295639038
-        },
-        {
-          "name": "hydrogel surface modification",
-          "score": 0.4659999907016754
-        }
-      ],
-      "abstract": "We introduce hydrophobically modified hydrogels as a new and highly effective platform for accelerating interfacial water evaporation. We found that the evaporation rate varies non-monotonically with hydrophobic content. The rate peaks at an intermediate degree of modification, where it exceeds that of the pristine hydrophilic hydrogel enhanced evaporation from hydrogels is often attributed to a reduction in evaporation enthalpy, but this interpretation remains debated and does not adequately explain our observations. To examine this behavior, we use Kissinger-Eyring analysis to assess the activation parameters governing evaporation. The enhanced evaporation rate is associated with a substantially less negative apparent activation entropy, consistent with enthalpy-entropy compensation: the entropic contribution offsets the increased activation enthalpy. Spectroscopy, liquid-phase atomic force microscopy, and molecular dynamics simulations together suggest that mobile hydrophobic side chains disrupt local water ordering. These findings identify activation entropy as an important consideration in hydrogel evaporation and support hydrophobic modification as a strategy for tuning interfacial water organization and evaporation kinetics beyond approaches focused solely on reducing evaporation enthalpy.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: atomic force microscopy; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252542533"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252554935",
-      "openalex_id": "W7252554935",
-      "doi": "https://doi.org/10.1002/ange.4147236",
-      "title": "Kinetically Favorable Hydrogen Evolution Pathways Mediated by a Hydrogen‐Bonded Organic Framework",
-      "publication_date": "2026-12-15",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Angewandte Chemie",
-      "url": "https://doi.org/10.1002/ange.4147236",
-      "score": 7.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 1,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 7.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [
-        "hydrogen-bond network"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5108870332",
-          "name": "Hong‐Gang Du",
-          "position": "first",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5061420460",
-          "name": "Hai‐hua Huang",
-          "position": "middle",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5100307768",
-          "name": "Li‐Dong Wang",
-          "position": "middle",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5169352224",
-          "name": "Mei‐Ying Zhong",
-          "position": "middle",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5169398039",
-          "name": "Zhi‐Hua Pan",
-          "position": "middle",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5003922176",
-          "name": "Yuhai Dou",
-          "position": "middle",
-          "institutions": [
-            "University of Shanghai for Science and Technology"
-          ]
-        },
-        {
-          "id": "A5075422291",
-          "name": "X. J. Zhang",
-          "position": "middle",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5098418850",
-          "name": "Sun Wen‐Zhu",
-          "position": "middle",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5169381198",
-          "name": "Li‐Zhi Pan",
-          "position": "middle",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        },
-        {
-          "id": "A5040466916",
-          "name": "Chun‐Ting He",
-          "position": "last",
-          "institutions": [
-            "Jiangxi Normal University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10030",
-          "name": "Electrocatalysts for Energy Conversion",
-          "score": 0.9984999895095825
-        },
-        {
-          "id": "T10409",
-          "name": "Fuel Cells and Related Materials",
-          "score": 0.00039999998989515007
-        },
-        {
-          "id": "T12038",
-          "name": "Covalent Organic Framework Applications",
-          "score": 9.999999747378752e-05
-        }
-      ],
-      "keywords": [
-        {
-          "name": "hydrogen evolution reaction",
-          "score": 0.9929999709129333
-        },
-        {
-          "name": "hydrogen-bonded organic frameworks",
-          "score": 0.9929999709129333
-        },
-        {
-          "name": "water electrolysis",
-          "score": 0.5299999713897705
-        },
-        {
-          "name": "hydroxyl desorption",
-          "score": 0.7649999856948853
-        },
-        {
-          "name": "active site regeneration",
-          "score": 0.8270000219345093
-        },
-        {
-          "name": "anion exchange membrane water electrolysis",
-          "score": 0.7200000286102295
-        },
-        {
-          "name": "supported electrocatalysts",
-          "score": 0.7630000114440918
-        },
-        {
-          "name": "low overpotential",
-          "score": 0.5619999766349792
-        }
-      ],
-      "abstract": "Programmable hydrogen-bond networks position hydrogen-bonded organic frameworks (HOFs) as attractive proton-management platforms for the hydrogen evolution reaction. Yet whether HOF-tethered protons can serve as reactants rather than spectators remains unverified. Here, we report a Ru cluster/HOF catalyst (MEC-22) exhibiting a hydrogen-bond proton pumping-coupling (HB-PPC) mechanism: H2O adsorbed on Ru undergoes carbonyl-assisted O-H cleavage; the proton shuttles to an adjacent amino group, and is pumped onto Ru, subsequently couples with a residual N-H proton to evolve H2. Concurrently, the HOF-induced interfacial water networks facilitate the *OH desorption, enabling active-site regeneration. Therefore, MEC-22 achieves an ultralow overpotential of 8.6 ± 0.5 mV at 10 mA·cm-2 with a Tafel slope of 12.2 ± 0.4 mV·dec-1 and sustains 2 A·cm-2 for > 36 days with negligible degradation in anion exchange membrane water electrolysis. This work redefines HOFs as active proton reservoirs rather than passive scaffolds, establishing a generalizable paradigm for supported electrocatalysts.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: hydrogen-bond network; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252554935"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252820479",
-      "openalex_id": "W7252820479",
-      "doi": "https://doi.org/10.1016/j.mser.2026.101363",
-      "title": "Regulation of interfacial water structure: Advances for water/seawater electrolysis systems",
-      "publication_date": "2026-12-18",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Materials Science and Engineering: R: Reports",
-      "url": "https://doi.org/10.1016/j.mser.2026.101363",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 0,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5101693828",
-          "name": "Wenying Liu",
-          "position": "first",
-          "institutions": []
-        },
-        {
-          "id": "A5146718338",
-          "name": "Zihan Xia",
-          "position": "middle",
-          "institutions": []
-        },
-        {
-          "id": "A5169630528",
-          "name": "Yanan Xia",
-          "position": "middle",
-          "institutions": []
-        },
-        {
-          "id": "A5100518290",
-          "name": "Qingguo Meng",
-          "position": "middle",
-          "institutions": []
-        },
-        {
-          "id": "A5169550031",
-          "name": "Xiaobin Liu",
-          "position": "middle",
-          "institutions": []
-        },
-        {
-          "id": "A5032135658",
-          "name": "Jingqi Chi",
-          "position": "middle",
-          "institutions": []
-        },
-        {
-          "id": "A5169655688",
-          "name": "Lei Wang",
-          "position": "last",
-          "institutions": []
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10030",
-          "name": "Electrocatalysts for Energy Conversion",
-          "score": 0.9843999743461609
-        },
-        {
-          "id": "T14488",
-          "name": "Chemical and Physical Studies",
-          "score": 0.0020000000949949026
-        },
-        {
-          "id": "T10409",
-          "name": "Fuel Cells and Related Materials",
-          "score": 0.0010000000474974513
-        }
-      ],
-      "keywords": [
-        {
-          "name": "interfacial water structure",
-          "score": 0.9929999709129333
-        },
-        {
-          "name": "water electrolysis",
-          "score": 0.8349999785423279
-        },
-        {
-          "name": "seawater electrolysis",
-          "score": 0.9950000047683716
-        },
-        {
-          "name": "water splitting",
-          "score": 0.4909999966621399
-        },
-        {
-          "name": "electrode-electrolyte interface",
-          "score": 0.7179999947547913
-        },
-        {
-          "name": "water oxidation",
-          "score": 0.335999995470047
-        },
-        {
-          "name": "hydrogen production",
-          "score": 0.593999981880188
-        }
-      ],
-      "abstract": "",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252820479"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252700444",
-      "openalex_id": "W7252700444",
-      "doi": "https://doi.org/10.1021/acsmaterialslett.6c00961",
-      "title": "“Soft-then-Hard” Adhesion: How Marine Organisms Inspired the Next Generation of Wet Adhesives",
-      "publication_date": "2026-12-17",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "ACS Materials Letters",
-      "url": "https://doi.org/10.1021/acsmaterialslett.6c00961",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 0,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5012995558",
-          "name": "Hongjian Huang",
-          "position": "first",
-          "institutions": [
-            "Quanzhou Vocational and Technical University"
-          ]
-        },
-        {
-          "id": "A5169517132",
-          "name": "Silong Zheng",
-          "position": "middle",
-          "institutions": [
-            "Quanzhou Vocational and Technical University"
-          ]
-        },
-        {
-          "id": "A5169497004",
-          "name": "Zhenglin Zhang",
-          "position": "middle",
-          "institutions": [
-            "Quanzhou Vocational and Technical University"
-          ]
-        },
-        {
-          "id": "A5169515651",
-          "name": "Xinjie Chen",
-          "position": "middle",
-          "institutions": [
-            "Quanzhou Vocational and Technical University"
-          ]
-        },
-        {
-          "id": "A5169489624",
-          "name": "Jinwen Wang",
-          "position": "middle",
-          "institutions": [
-            "Quanzhou Vocational and Technical University"
-          ]
-        },
-        {
-          "id": "A5169515344",
-          "name": "Jianxin Mu",
-          "position": "last",
-          "institutions": [
-            "Quanzhou Vocational and Technical University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10859",
-          "name": "Polymer Surface Interaction Studies",
-          "score": 0.5961999893188477
-        },
-        {
-          "id": "T12071",
-          "name": "Marine Biology and Environmental Chemistry",
-          "score": 0.31130000948905945
-        },
-        {
-          "id": "T11799",
-          "name": "Adhesion, Friction, and Surface Interactions",
-          "score": 0.053700000047683716
-        }
-      ],
-      "keywords": [
-        {
-          "name": "mussel adhesive proteins",
-          "score": 0.6729999780654907
-        },
-        {
-          "name": "barnacles",
-          "score": 0.7670000195503235
-        },
-        {
-          "name": "cation-π interactions",
-          "score": 0.7850000262260437
-        },
-        {
-          "name": "π-π stacking",
-          "score": 0.9160000085830688
-        },
-        {
-          "name": "biomimetic adhesives",
-          "score": 0.9459999799728394
-        },
-        {
-          "name": "wound closure",
-          "score": 0.5879999995231628
-        },
-        {
-          "name": "hemostasis",
-          "score": 0.847000002861023
-        },
-        {
-          "name": "wet adhesion",
-          "score": 0.6899999976158142
-        },
-        {
-          "name": "biodegradable adhesives",
-          "score": 0.859000027179718
-        }
-      ],
-      "abstract": "Marine organisms have evolved sophisticated strategies for robust adhesion in wet environments, offering valuable inspiration for synthetic wet adhesives. This review explores the adhesion mechanisms of three representative species: mussels, barnacles, and sandcastle worms. Mussels rely on catechol-based adhesion chemistry and a “soft-then-hard” curing process. Barnacles use substrate-selective temporary adhesion and permanently deposit proteins via cation–π and π–π stacking interactions. Sandcastle worms rely on polyelectrolyte coacervation and pH-triggered ionic crosslinking. These biological systems primarily depend on two principles: stimulus-responsive solidification and interfacial water management. Inspired by these mechanisms, researchers have developed a range of biomimetic adhesives, including polyelectrolyte coacervates, protein-based aggregates, and catechol-containing polymers, and have translated them into practical materials. These adhesives show promise for wound closure, tissue sealing, hemostasis, and underwater engineering. Advancing next-generation wet adhesives inspired by marine organisms should prioritize dynamic adaptability, multifunctional integration, and biodegradability.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252700444"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252562210",
-      "openalex_id": "W7252562210",
-      "doi": "https://doi.org/10.1016/j.biosystems.2026.106047",
-      "title": "From collective water ordering to biological complexity: Quantum electrodynamics (QED), Prigoginian Informational Dissipation (PID) and the emergence of hierarchical memory",
-      "publication_date": "2026-12-17",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Biosystems",
-      "url": "https://doi.org/10.1016/j.biosystems.2026.106047",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 0,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [
-        "confined water"
-      ],
-      "matched_medium": [],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "confined water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5021644463",
-          "name": "Salvatore Chirumbolo",
-          "position": "first",
-          "institutions": [
-            "University of Verona"
-          ]
-        },
-        {
-          "id": "A5008389661",
-          "name": "Antonio Vella",
-          "position": "last",
-          "institutions": [
-            "Azienda Ospedaliera Universitaria Integrata Verona"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T14299",
-          "name": "Complex Systems and Dynamics",
-          "score": 0.421099990606308
-        },
-        {
-          "id": "T14488",
-          "name": "Chemical and Physical Studies",
-          "score": 0.3441999852657318
-        },
-        {
-          "id": "T11520",
-          "name": "Advanced Thermodynamics and Statistical Mechanics",
-          "score": 0.08169999718666077
-        }
-      ],
-      "keywords": [
-        {
-          "name": "liquid water",
-          "score": 0.6850000023841858
-        },
-        {
-          "name": "quantum electrodynamics",
-          "score": 0.8169999718666077
-        },
-        {
-          "name": "hierarchical memory",
-          "score": 0.8050000071525574
-        },
-        {
-          "name": "non-Markovian effects",
-          "score": 0.9350000023841858
-        },
-        {
-          "name": "symmetry breaking",
-          "score": 0.5860000252723694
-        },
-        {
-          "name": "protein folding",
-          "score": 0.8090000152587891
-        },
-        {
-          "name": "Landauer's principle",
-          "score": 0.8149999976158142
-        },
-        {
-          "name": "biological self-organization",
-          "score": 0.7979999780654907
-        },
-        {
-          "name": "confined water",
-          "score": 0.5490000247955322
-        }
-      ],
-      "abstract": "",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: confined water; topic queries: confined water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252562210"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252686992",
-      "openalex_id": "W7252686992",
-      "doi": "https://doi.org/10.1002/smll.77238",
-      "title": "Synergistic Hydrogen Evolution‐Free Electrolytes Enable Stable Aqueous Zinc Metal Batteries",
-      "publication_date": "2026-12-16",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Small",
-      "url": "https://doi.org/10.1002/smll.77238",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 0,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5169503408",
-          "name": "Min Wang",
-          "position": "first",
-          "institutions": [
-            "Changzhou Institute of Technology"
-          ]
-        },
-        {
-          "id": "A5124868911",
-          "name": "Yixuan Liang",
-          "position": "middle",
-          "institutions": [
-            "Changzhou Institute of Technology"
-          ]
-        },
-        {
-          "id": "A5134708555",
-          "name": "Tianyi Li",
-          "position": "middle",
-          "institutions": [
-            "Changzhou Institute of Technology"
-          ]
-        },
-        {
-          "id": "A5100705180",
-          "name": "Xin Liu",
-          "position": "middle",
-          "institutions": [
-            "Changzhou Institute of Technology"
-          ]
-        },
-        {
-          "id": "A5169463986",
-          "name": "Chaoyang Wang",
-          "position": "middle",
-          "institutions": [
-            "Jiamusi University"
-          ]
-        },
-        {
-          "id": "A5169464519",
-          "name": "Niling Dong",
-          "position": "middle",
-          "institutions": [
-            "Tongji University"
-          ]
-        },
-        {
-          "id": "A5108203451",
-          "name": "Fan Su",
-          "position": "middle",
-          "institutions": [
-            "Nanjing Forestry University"
-          ]
-        },
-        {
-          "id": "A5017147481",
-          "name": "Chao Huangfu",
-          "position": "middle",
-          "institutions": [
-            "Changzhou Institute of Technology"
-          ]
-        },
-        {
-          "id": "A5068531531",
-          "name": "Hailin Shen",
-          "position": "middle",
-          "institutions": [
-            "Changzhou Institute of Technology"
-          ]
-        },
-        {
-          "id": "A5152940863",
-          "name": "Zhenghui Pan",
-          "position": "last",
-          "institutions": [
-            "Tongji University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T11690",
-          "name": "Aqueous and Flow Batteries",
-          "score": 1.0
-        },
-        {
-          "id": "T10030",
-          "name": "Electrocatalysts for Energy Conversion",
-          "score": 0.0
-        },
-        {
-          "id": "T10090",
-          "name": "ZnO doping and properties",
-          "score": 0.0
-        }
-      ],
-      "keywords": [
-        {
-          "name": "aqueous zinc metal batteries",
-          "score": 0.8709999918937683
-        },
-        {
-          "name": "hydrogen evolution suppression",
-          "score": 0.9229999780654907
-        },
-        {
-          "name": "electrolyte additives",
-          "score": 0.7170000076293945
-        },
-        {
-          "name": "glycerol",
-          "score": 0.9340000152587891
-        },
-        {
-          "name": "ammonium sulfate",
-          "score": 0.9980000257492065
-        },
-        {
-          "name": "zinc sulfate electrolyte",
-          "score": 0.8939999938011169
-        },
-        {
-          "name": "zinc anode stability",
-          "score": 0.6759999990463257
-        },
-        {
-          "name": "Zn2+ solvation structure",
-          "score": 0.8820000290870667
-        },
-        {
-          "name": "LUMO energy",
-          "score": 0.8199999928474426
-        },
-        {
-          "name": "zinc dendrite suppression",
-          "score": 0.8529999852180481
-        },
-        {
-          "name": "symmetric zinc cells",
-          "score": 0.656000018119812
-        },
-        {
-          "name": "Zn-MnO2 full cell",
-          "score": 0.8339999914169312
-        }
-      ],
-      "abstract": "Aqueous zinc ion batteries (ZIBs) hold great promise for large-scale energy storage due to their low cost, high intrinsic safety and satisfactory theoretical capacity. Nevertheless, their practical deployment is severely hindered by several side reactions on metallic Zn anodes, especially the hydrogen evolution reaction (HER). Herein, a high-efficiency electrolyte design is proposed by introducing glycerol and ammonium sulfate additives into zinc sulfate to synergistically realize HER-free and stable Zn anode via solvation structure modulation and interfacial cation mediation. First, theoretical calculations reveal that glycerol regulates the Zn2+ solvation structures and elevates their lowest unoccupied molecular orbital (LUMO) energy level to weaken the reducibility of coordinated water, intrinsically inhibiting HER. Concurrently, positively charged NH4 + forms an interfacial water-poor layer via preferential adsorption, physically blocking active water and homogenizing the interfacial electric field to suppress both HER and Zn dendrites. Consequently, the HER-free electrolytes enable Zn||Zn symmetric cells delivering a long cycling lifespan over 4000 h at 0.2 mA cm-2/0.2 mAh cm-2 with progressively reduced voltage hysteresis and maintaining stable cycling even after a 2-month resting period. Moreover, when assembled into Zn||MnO2 full cells, the electrolyte significantly boosts cycling stability and capacity retention.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252686992"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252595244",
-      "openalex_id": "W7252595244",
-      "doi": "https://doi.org/10.1016/j.porgcoat.2026.110828",
-      "title": "Study on film formation of polymer-based waterproofing coatings by LF-NMR",
-      "publication_date": "2026-12-16",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Progress in Organic Coatings",
-      "url": "https://doi.org/10.1016/j.porgcoat.2026.110828",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 0,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5169396482",
-          "name": "Jing Wang",
-          "position": "first",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5111737508",
-          "name": "Xia Miao",
-          "position": "middle",
-          "institutions": [
-            "SINOPEC Petroleum Engineering Technology Research Institute (China)"
-          ]
-        },
-        {
-          "id": "A5152464771",
-          "name": "Chen Feng",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5169356065",
-          "name": "Yimo Chen",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5016198107",
-          "name": "Zhaoyang Liu",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5144047616",
-          "name": "Liquan Zhang",
-          "position": "middle",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        },
-        {
-          "id": "A5169433292",
-          "name": "Feng Zhang",
-          "position": "middle",
-          "institutions": [
-            "China State Construction Engineering (China)"
-          ]
-        },
-        {
-          "id": "A5169422069",
-          "name": "Jinhua Liu",
-          "position": "middle",
-          "institutions": [
-            "SINOPEC Petroleum Engineering Technology Research Institute (China)"
-          ]
-        },
-        {
-          "id": "A5100689091",
-          "name": "Xiangming Kong",
-          "position": "last",
-          "institutions": [
-            "Tsinghua University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T12603",
-          "name": "NMR spectroscopy and applications",
-          "score": 0.9721999764442444
-        },
-        {
-          "id": "T10033",
-          "name": "Concrete and Cement Materials Research",
-          "score": 0.009399999864399433
-        },
-        {
-          "id": "T12152",
-          "name": "Concrete Properties and Behavior",
-          "score": 0.0017000000225380063
-        }
-      ],
-      "keywords": [
-        {
-          "name": "film formation",
-          "score": 0.8859999775886536
-        },
-        {
-          "name": "low-field NMR",
-          "score": 0.8769999742507935
-        },
-        {
-          "name": "CPMG sequence",
-          "score": 0.781000018119812
-        },
-        {
-          "name": "free water",
-          "score": 0.5479999780654907
-        },
-        {
-          "name": "interfacial water",
-          "score": 0.875
-        },
-        {
-          "name": "calcium carbonate filler",
-          "score": 0.6919999718666077
-        },
-        {
-          "name": "Portland cement",
-          "score": 0.7609999775886536
-        },
-        {
-          "name": "drying kinetics",
-          "score": 0.7160000205039978
-        },
-        {
-          "name": "core-shell latex particles",
-          "score": 0.8029999732971191
-        },
-        {
-          "name": "particle coalescence",
-          "score": 0.7289999723434448
-        },
-        {
-          "name": "in situ monitoring",
-          "score": 0.6359999775886536
-        }
-      ],
-      "abstract": "",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252595244"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252586122",
-      "openalex_id": "W7252586122",
-      "doi": "https://doi.org/10.5281/zenodo.25306577",
-      "title": "Quantum Field Theory of Acupuncture Meridians and Fascial Bio-Transduction: Piezoelectric Collagen Waveguides, Interfacial Coherence Domains, and Topological Soliton Propagation in SU(3)M × U(1)YN",
-      "publication_date": "2026-12-16",
-      "publication_year": 2026,
-      "type": "preprint",
-      "source": "Zenodo (CERN European Organization for Nuclear Research)",
-      "url": "https://doi.org/10.5281/zenodo.25306577",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 0,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5157926941",
-          "name": "Piottante Pierluigi",
-          "position": "first",
-          "institutions": []
-        }
-      ],
-      "topics": [
-        {
-          "id": "T13044",
-          "name": "Biofield Effects and Biophysics",
-          "score": 0.9696999788284302
-        },
-        {
-          "id": "T11683",
-          "name": "Quantum and Classical Electrodynamics",
-          "score": 0.004600000102072954
-        },
-        {
-          "id": "T11327",
-          "name": "Acupuncture Treatment Research Studies",
-          "score": 0.004000000189989805
-        }
-      ],
-      "keywords": [
-        {
-          "name": "acupuncture meridians",
-          "score": 0.9890000224113464
-        },
-        {
-          "name": "fascia",
-          "score": 0.6830000281333923
-        },
-        {
-          "name": "piezoelectric properties",
-          "score": 0.949999988079071
-        },
-        {
-          "name": "pyroelectric effect",
-          "score": 0.9350000023841858
-        },
-        {
-          "name": "topological solitons",
-          "score": 0.8510000109672546
-        },
-        {
-          "name": "qi",
-          "score": 0.3790000081062317
-        },
-        {
-          "name": "deqi",
-          "score": 0.7559999823570251
-        },
-        {
-          "name": "moxibustion",
-          "score": 0.7889999747276306
-        },
-        {
-          "name": "electroacupuncture",
-          "score": 0.8510000109672546
-        },
-        {
-          "name": "Ginzburg-Landau theory",
-          "score": 0.6489999890327454
-        },
-        {
-          "name": "Samskara",
-          "score": 0.6269999742507935
-        },
-        {
-          "name": "Nadi",
-          "score": 0.42100000381469727
-        },
-        {
-          "name": "cakra",
-          "score": 0.7680000066757202
-        }
-      ],
-      "abstract": "Building upon the non-local cognitive gauge extension SU(3)M × U(1)YN and Anselmi–Piva fakeon gravity formalized in the Main Paper (DOI: 10.5281/zenodo.23219591), this work establishes a physical field-theoretic model of acupuncture meridians (Jingluo) and needle-induced bio-transduction. Key Theoretical Contributions & Biophysical Mechanisms: Composite Fascial Waveguides: Peripheral meridian pathways are anchored to intermuscular and intramuscular connective-tissue (fascial) planes, where non-centrosymmetric type-I collagen fibrils act as quasi-one-dimensional piezoelectric and pyroelectric lattices (Kshiti) enveloped by Quantum Electrodynamic (QED) interfacial water Coherence Domains (DCD ≈ 100 nm, protective energy gap ΔECD ≈ 0.26 eV ≃ 10 kBT). Topological Flux Confinement & Physiological Qi: Within this hydrated collagen waveguide, the cognitive gauge field AaM,μ and topological tensor BM,μν confine into quasi-1D flux filaments carrying conserved U(1)YN Noether phase currents (JμYN), identified with physiological Qi, while energetic stagnation (Bi syndrome) corresponds to trapped discrete Samskara topological charge (QSam,a ≥ 1). Piezoelectric Needle Grasp & Deqi Soliton Propagation: Mechanical needle rotation (needle grasp) generates shear-induced piezoelectric polarization (Pi = dijkσjk) driving a non-Abelian Wilson loop holonomy W3[C] past the cubic Ginzburg–Landau barrier (dabc). Crossing the Landau–Haken bifurcation threshold collapses the topological mass gap Δtop(Ξcoh), discharges local stasis (QSam,a → 0), and launches a self-sustaining solitonic coherence wave (Deqi) coupling peripheral meridians to central neuroendocrine resonators (Cakras and axial Nadis) and limbic regulatory networks. Unified Thermal & Electrical Pumping: The formalism incorporates thermal moxibustion via collagen pyroelectricity (ΔPi = piΔT) coupled with infrared QED pumping, as well as low-frequency electroacupuncture (2–100 Hz). Falsifiable Protocols: Three controlled experimenta ...",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252586122"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252549337",
-      "openalex_id": "W7252549337",
-      "doi": "https://doi.org/10.1111/jmi.70219",
-      "title": "Nanoscale mechanical instabilities in supported and suspended 2D materials",
-      "publication_date": "2026-12-16",
-      "publication_year": 2026,
-      "type": "article",
-      "source": "Journal of Microscopy",
-      "url": "https://doi.org/10.1111/jmi.70219",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 2,
-        "high": 0,
-        "medium": 2,
-        "exclusion": 0,
-        "query": 0.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [],
-      "matched_medium": [
-        "2D materials",
-        "graphene"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [],
-      "routes": [
-        "seed"
-      ],
-      "tracked_authors": [
-        "Kostya S. Novoselov"
-      ],
-      "authors": [
-        {
-          "id": "A5080597231",
-          "name": "Nicholas D. Kay",
-          "position": "first",
-          "institutions": [
-            "Lancaster University"
-          ]
-        },
-        {
-          "id": "A5025384988",
-          "name": "Franco Dinelli",
-          "position": "middle",
-          "institutions": [
-            "National Institute of Optics",
-            "National Research Council"
-          ]
-        },
-        {
-          "id": "A5169340009",
-          "name": "Mark Rosamond",
-          "position": "middle",
-          "institutions": [
-            "University of Leeds"
-          ]
-        },
-        {
-          "id": "A5026874601",
-          "name": "Dagou A. Zeze",
-          "position": "middle",
-          "institutions": [
-            "Durham University"
-          ]
-        },
-        {
-          "id": "A5133816362",
-          "name": "Vladimir Falko",
-          "position": "middle",
-          "institutions": [
-            "University of Manchester"
-          ]
-        },
-        {
-          "id": "A5072248970",
-          "name": "Kostya S. Novoselov",
-          "position": "middle",
-          "institutions": [
-            "National University of Singapore",
-            "University of Manchester",
-            "Institute for Functional Intelligent Materials"
-          ]
-        },
-        {
-          "id": "A5076914161",
-          "name": "Benjamin J. Robinson",
-          "position": "middle",
-          "institutions": [
-            "Lancaster University"
-          ]
-        },
-        {
-          "id": "A5084422778",
-          "name": "Oleg Victor Kolosov",
-          "position": "last",
-          "institutions": [
-            "Lancaster University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10923",
-          "name": "Force Microscopy Techniques and Applications",
-          "score": 0.9282000064849854
-        },
-        {
-          "id": "T10083",
-          "name": "Graphene research and applications",
-          "score": 0.06629999727010727
-        },
-        {
-          "id": "T10275",
-          "name": "2D Materials and Applications",
-          "score": 0.0007999999797903001
-        }
-      ],
-      "keywords": [
-        {
-          "name": "two-dimensional materials",
-          "score": 0.9129999876022339
-        },
-        {
-          "name": "mechanical instability",
-          "score": 0.7799999713897705
-        },
-        {
-          "name": "suspended graphene",
-          "score": 0.7070000171661377
-        },
-        {
-          "name": "snap-through buckling",
-          "score": 0.8889999985694885
-        },
-        {
-          "name": "force modulation microscopy",
-          "score": 0.9629999995231628
-        },
-        {
-          "name": "ultrasonic force microscopy",
-          "score": 1.0
-        },
-        {
-          "name": "ripples",
-          "score": 0.7070000171661377
-        },
-        {
-          "name": "stress heterogeneity",
-          "score": 0.7350000143051147
-        },
-        {
-          "name": "nanomechanical properties",
-          "score": 0.6679999828338623
-        },
-        {
-          "name": "strain engineering",
-          "score": 0.8650000095367432
-        }
-      ],
-      "abstract": "With their high in-plane elastic modulus and ultra-low bending stiffness, 2D materials (2DMs) are uniquely susceptible to their local nanoscale topography, dictating the strain environment from which so many of their properties are affected. This local environment varies from stiff in-plane but highly compliant for out-of-plane displacement in suspended monolayer 2DMs, to supported mechanically stiff multilayered heterostructures. To probe such a broad range of nanomechanical properties requires two complementary techniques, which we present here as a combined approach for studying 2DMs and their heterostructures. Firstly, we demonstrate the applicability of force modulation microscopy (FMM) with which we can map snap-through buckling instabilities in suspended graphene, showing the highly inhomogeneous and sensitive nature of these phenomena over nanometre length scales. We subsequently demonstrate the complementarity of ultrasonic force microscopy (UFM)-a technique that is sensitive to sample stiffness thousands of times larger than the static cantilever-bringing nanoscale mechanics of small and stiff nanobubbles and ripples in 2DMs within reach. Utilising UFM we demonstrate inhomogeneities in graphene nanobubbles as well as probing subsurface properties of materials. Combining these techniques, we show how stress inhomogeneities manifest in suspended and supported sample regions separated by 100s of nm. Linking these two and probing mechanical instabilities in 2DM provides insight useful for future strain-engineering and 2DMs NEMS device design.",
-      "cited_by_count": 0,
-      "evidence": "medium-priority keywords: 2D materials, graphene; tracked author(s): Kostya S. Novoselov; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": true,
-      "alternate_ids": [
-        "https://openalex.org/W7252549337"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252631239",
-      "openalex_id": "W7252631239",
-      "doi": "https://doi.org/10.1002/adma.76127",
-      "title": "Decoding the Dynamic Electrochemical Interface of Hydrogen Evolution via Multiscale Simulations and In Situ Characterization",
-      "publication_date": "2026-12-16",
-      "publication_year": 2026,
-      "type": "review",
-      "source": "Advanced Materials",
-      "url": "https://doi.org/10.1002/adma.76127",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 0,
-        "high": 3,
-        "medium": 0,
-        "exclusion": 0,
-        "query": 1.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [
-        "interfacial water"
-      ],
-      "matched_medium": [],
-      "matched_exclusion": [],
-      "matched_queries": [
-        "interfacial water"
-      ],
-      "routes": [
-        "topic"
-      ],
-      "tracked_authors": [],
-      "authors": [
-        {
-          "id": "A5003666476",
-          "name": "Qian‐Xi Lv",
-          "position": "first",
-          "institutions": [
-            "China University of Petroleum, East China",
-            "State Key Laboratory of Heavy Oil"
-          ]
-        },
-        {
-          "id": "A5169373138",
-          "name": "Sheng‐Jun Xu",
-          "position": "middle",
-          "institutions": [
-            "China University of Petroleum, East China",
-            "State Key Laboratory of Heavy Oil"
-          ]
-        },
-        {
-          "id": "A5169389955",
-          "name": "Xiao‐Meng Liu",
-          "position": "middle",
-          "institutions": [
-            "China University of Petroleum, East China",
-            "State Key Laboratory of Heavy Oil"
-          ]
-        },
-        {
-          "id": "A5062331341",
-          "name": "Yong‐Ming Chai",
-          "position": "middle",
-          "institutions": [
-            "China University of Petroleum, East China",
-            "State Key Laboratory of Heavy Oil"
-          ]
-        },
-        {
-          "id": "A5100746745",
-          "name": "Bin Dong",
-          "position": "last",
-          "institutions": [
-            "China University of Petroleum, East China",
-            "State Key Laboratory of Heavy Oil"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10030",
-          "name": "Electrocatalysts for Energy Conversion",
-          "score": 1.0
-        },
-        {
-          "id": "T11784",
-          "name": "CO2 Reduction Techniques and Catalysts",
-          "score": 0.0
-        },
-        {
-          "id": "T10192",
-          "name": "Catalytic Processes in Materials Science",
-          "score": 0.0
-        }
-      ],
-      "keywords": [
-        {
-          "name": "hydrogen evolution reaction",
-          "score": 0.9990000128746033
-        },
-        {
-          "name": "electrocatalysts",
-          "score": 0.8180000185966492
-        },
-        {
-          "name": "catalyst reconstruction",
-          "score": 0.6700000166893005
-        },
-        {
-          "name": "interfacial water",
-          "score": 0.9570000171661377
-        },
-        {
-          "name": "ab initio molecular dynamics",
-          "score": 0.9319999814033508
-        },
-        {
-          "name": "multiscale modeling",
-          "score": 0.8790000081062317
-        },
-        {
-          "name": "in situ characterization",
-          "score": 0.8849999904632568
-        },
-        {
-          "name": "in situ spectroscopy",
-          "score": 0.6809999942779541
-        },
-        {
-          "name": "in situ imaging",
-          "score": 0.6729999780654907
-        },
-        {
-          "name": "catalyst design",
-          "score": 0.4449999928474426
-        }
-      ],
-      "abstract": "The design of electrocatalysts for hydrogen evolution reaction (HER) is shifting from traditional static structure-activity relationships toward the regulation of dynamic interfacial behaviors. Emerging studies suggest that the electrochemical interface is defined by the simultaneous reconstruction of the catalysts and the evolution of interfacial water molecules. This review is the first to incorporate catalyst reconstruction and interfacial water evolution into a \"dynamic interfacial co-evolution\" framework, revealing the bidirectional feedback mechanism between the two processes. Through an in-depth analysis of the catalyst reconstruction pathways and strategies for regulating interfacial water, this study reveals how these factors collectively form a truly catalytically active interface. Then, it highlights the computational leap in elucidating these dynamic behaviors, tracing the evolution from static density functional theory to ab initio molecular dynamics, and ultimately to multiscale deep learning-based molecular dynamics (DLMD). DLMD enables the simulation of complex interfaces across nanosecond to microsecond regimes. Additionally, recent advances in in situ imaging and in situ spectroscopic techniques are summarized to track the dynamic evolution of catalysts and interfacial water. Ultimately, this review establishes a comprehensive framework for understanding dynamic HER processes, offering critical insights for the rational design of next-generation catalysts.",
-      "cited_by_count": 0,
-      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
-      "reported_weekly": true,
-      "reported_issue": false,
-      "alternate_ids": [
-        "https://openalex.org/W7252631239"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7252608362",
-      "openalex_id": "W7252608362",
-      "doi": "https://doi.org/10.48550/arxiv.2612.24594",
-      "title": "Dark Exciton Dynamics in Rutile TiO2",
-      "publication_date": "2026-12-15",
-      "publication_year": 2026,
-      "type": "preprint",
-      "source": "arXiv",
-      "url": "https://doi.org/10.48550/arxiv.2612.24594",
-      "score": 6.0,
-      "score_components": {
-        "tracked_author": 2,
-        "high": 0,
-        "medium": 2,
-        "exclusion": 0,
-        "query": 0.0,
-        "recency": 2.0,
-        "total": 6.0
-      },
-      "matched_high": [],
-      "matched_medium": [
-        "2D materials",
-        "TiO2"
-      ],
-      "matched_exclusion": [],
-      "matched_queries": [],
-      "routes": [
-        "seed"
-      ],
-      "tracked_authors": [
-        "Mischa Bonn"
-      ],
-      "authors": [
-        {
-          "id": "A5169416710",
-          "name": "Jiamin Wang",
-          "position": "first",
-          "institutions": [
-            "Xiamen University"
-          ]
-        },
-        {
-          "id": "A5169376576",
-          "name": "Lei Gao",
-          "position": "middle",
-          "institutions": [
-            "Max Planck Institute for Polymer Research"
-          ]
-        },
-        {
-          "id": "A5039171823",
-          "name": "Hai I. Wang",
-          "position": "middle",
-          "institutions": [
-            "Utrecht University"
-          ]
-        },
-        {
-          "id": "A5017647814",
-          "name": "Mischa Bonn",
-          "position": "middle",
-          "institutions": [
-            "Max Planck Institute for Polymer Research"
-          ]
-        },
-        {
-          "id": "A5169402505",
-          "name": "Ye Yang",
-          "position": "last",
-          "institutions": [
-            "Xiamen University"
-          ]
-        }
-      ],
-      "topics": [
-        {
-          "id": "T10024",
-          "name": "TiO2 Photocatalysis and Solar Cells",
-          "score": 0.9067000150680542
+          "score": 0.7050999999046326
         },
         {
           "id": "T10752",
           "name": "Terahertz technology and applications",
-          "score": 0.023900000378489494
+          "score": 0.18410000205039978
         },
         {
-          "id": "T10275",
-          "name": "2D Materials and Applications",
-          "score": 0.015799999237060547
+          "id": "T11177",
+          "name": "Spectroscopy and Quantum Chemical Studies",
+          "score": 0.033799998462200165
         }
       ],
       "keywords": [
         {
-          "name": "dark excitons",
-          "score": 0.9950000047683716
+          "name": "two-dimensional ice",
+          "score": 0.7910000085830688
         },
         {
-          "name": "rutile TiO2",
-          "score": 0.9929999709129333
+          "name": "heavy water",
+          "score": 0.6399999856948853
         },
         {
-          "name": "exciton dynamics",
-          "score": 0.8889999985694885
+          "name": "isotope effects",
+          "score": 0.7170000076293945
         },
         {
-          "name": "time-resolved terahertz spectroscopy",
-          "score": 0.8389999866485596
+          "name": "anisotropic heating",
+          "score": 0.8500000238418579
         },
         {
-          "name": "photoconductivity",
-          "score": 0.9020000100135803
+          "name": "interfacial water",
+          "score": 0.8320000171661377
         },
         {
-          "name": "exciton dissociation",
-          "score": 0.9779999852180481
+          "name": "confined water",
+          "score": 0.6840000152587891
         },
         {
-          "name": "photocatalysis",
-          "score": 0.6790000200271606
+          "name": "square ice",
+          "score": 0.625
         },
         {
-          "name": "optoelectronics",
-          "score": 0.9850000143051147
+          "name": "liquid-like droplets",
+          "score": 0.8190000057220459
+        },
+        {
+          "name": "vibrational dynamics",
+          "score": 0.8289999961853027
+        },
+        {
+          "name": "non-equilibrium molecular dynamics",
+          "score": 0.7480000257492065
         }
       ],
-      "abstract": "Weakly bound dark excitons remain largely inaccessible because of their vanishing oscillator strength and substantial spectral overlap with the free-carrier continuum. Here we directly resolve dark exciton dynamics in rutile TiO2 using time-resolved terahertz (THz) spectroscopy, which probes excitons through their electric-dipole-allowed intra-excitonic transitions. Following photoexcitation, the complex photoconductivity evolves from a predominantly Drude response to one featuring a Lorentz oscillator near 0.55 THz, assigned to the 1s-2p intra-excitonic transition, yielding in an exciton Rydberg energy of 3.1 meV. This spectral-weight transfer tracks the conversion of free carriers into excitons. Both free-carrier and exciton kinetics are extracted from the time-resolved photoconductivity. Their pump-fluence dependence indicates carrier-collision-assisted exciton dissociation, while the temperature-dependent measurements reveal an additional thermally activated contribution to the exciton dissociation. These results provide a consistent picture of dark exciton dynamics in rutile TiO2, opening a pathway to systematically probe and exploit excitons in TiO2-based photocatalysis and optoelectronics.",
+      "abstract": "",
       "cited_by_count": 0,
-      "evidence": "medium-priority keywords: 2D materials, TiO2; tracked author(s): Mischa Bonn; recent publication (within 30 days).",
+      "evidence": "high-priority keywords: confined water, interfacial water; topic queries: confined water; recent publication (within 30 days).",
       "reported_weekly": true,
       "reported_issue": true,
       "alternate_ids": [
-        "https://openalex.org/W7252608362"
+        "https://openalex.org/W7160524238"
       ]
     },
     {
-      "id": "https://openalex.org/W7252690907",
-      "openalex_id": "W7252690907",
-      "doi": "https://doi.org/10.1021/acsomega.6c08255",
-      "title": "Energetics and Pathways of the First Hole Transfer at TiO2(001)/Water Interface",
-      "publication_date": "2026-12-17",
+      "id": "https://openalex.org/W7253901314",
+      "openalex_id": "W7253901314",
+      "doi": "https://doi.org/10.1021/acscatal.6c07537",
+      "title": "Photogenerated Holes Drive Interfacial Water Reorientation for Photocatalytic Water Oxidation",
+      "publication_date": "2026-12-21",
       "publication_year": 2026,
       "type": "article",
-      "source": "ACS Omega",
-      "url": "https://doi.org/10.1021/acsomega.6c08255",
-      "score": 5.0,
+      "source": "ACS Catalysis",
+      "url": "https://doi.org/10.1021/acscatal.6c07537",
+      "score": 8.0,
       "score_components": {
         "tracked_author": 0,
-        "high": 0,
+        "high": 3,
         "medium": 2,
         "exclusion": 0,
         "query": 1.0,
         "recency": 2.0,
-        "total": 5.0
+        "total": 8.0
       },
-      "matched_high": [],
+      "matched_high": [
+        "interfacial water"
+      ],
       "matched_medium": [
         "water interface",
         "TiO2"
       ],
       "matched_exclusion": [],
       "matched_queries": [
-        "titania water interface"
+        "interfacial water"
       ],
       "routes": [
         "topic"
@@ -3320,145 +382,1084 @@
       "tracked_authors": [],
       "authors": [
         {
-          "id": "A5055168644",
-          "name": "Fengshuang Han",
+          "id": "A5063859706",
+          "name": "Hong‐Jia Wang",
           "position": "first",
           "institutions": [
-            "North China University of Water Resources and Electric Power"
+            "Xiamen University"
           ]
         },
         {
-          "id": "A5100447196",
-          "name": "Kang Chen",
+          "id": "A5021329144",
+          "name": "Shunning Li",
           "position": "middle",
           "institutions": [
-            "North China University of Water Resources and Electric Power",
-            "PowerChina (China)"
+            "Peking University"
           ]
         },
         {
-          "id": "A5076664160",
-          "name": "Wanli Ma",
+          "id": "A5163972899",
+          "name": "Ze-Yu Zhang",
           "position": "middle",
           "institutions": [
-            "Zhengzhou University"
+            "Xiamen University"
           ]
         },
         {
-          "id": "A5136986047",
-          "name": "Mengtian Li",
+          "id": "A5158180205",
+          "name": "Ling-Yun Hu",
           "position": "middle",
           "institutions": [
-            "Zhengzhou University"
+            "Xiamen University"
           ]
         },
         {
-          "id": "A5169494978",
-          "name": "Yibo Wang",
+          "id": "A5083276929",
+          "name": "Zheng Rui-jie",
           "position": "middle",
           "institutions": [
-            "North China University of Water Resources and Electric Power"
+            "Xiamen University"
           ]
         },
         {
-          "id": "A5169462826",
-          "name": "Liya Zhu",
+          "id": "A5006880897",
+          "name": "Ye Yang",
           "position": "middle",
           "institutions": [
-            "Zhengzhou University"
+            "Xiamen University"
           ]
         },
         {
-          "id": "A5100617650",
-          "name": "Xiao Chen",
+          "id": "A5022990691",
+          "name": "Chenxin Hou",
           "position": "middle",
           "institutions": [
-            "North China University of Water Resources and Electric Power"
+            "Peking University"
           ]
         },
         {
-          "id": "A5033478638",
-          "name": "Weishu Wang",
+          "id": "A5050314130",
+          "name": "Hua Zhang",
+          "position": "middle",
+          "institutions": [
+            "Xiamen University",
+            "Tan Kah Kee Innovation Laboratory"
+          ]
+        },
+        {
+          "id": "A5083083574",
+          "name": "Qingchi Xu",
+          "position": "middle",
+          "institutions": [
+            "Xiamen University"
+          ]
+        },
+        {
+          "id": "A5111517900",
+          "name": "Bing Hui Chen",
+          "position": "middle",
+          "institutions": [
+            "Xiamen University"
+          ]
+        },
+        {
+          "id": "A5055477551",
+          "name": "Feng Ming Pan",
+          "position": "middle",
+          "institutions": [
+            "Peking University"
+          ]
+        },
+        {
+          "id": "A5100462032",
+          "name": "Jian‐Feng Li",
           "position": "last",
           "institutions": [
-            "North China University of Water Resources and Electric Power"
+            "Xiamen University",
+            "Tan Kah Kee Innovation Laboratory",
+            "Minnan Normal University"
           ]
         }
       ],
       "topics": [
         {
-          "id": "T10024",
-          "name": "TiO2 Photocatalysis and Solar Cells",
-          "score": 0.9301999807357788
-        },
-        {
           "id": "T10078",
           "name": "Advanced Photocatalysis Techniques",
-          "score": 0.04729999974370003
+          "score": 0.9984999895095825
+        },
+        {
+          "id": "T10024",
+          "name": "TiO2 Photocatalysis and Solar Cells",
+          "score": 0.0007999999797903001
         },
         {
           "id": "T10030",
           "name": "Electrocatalysts for Energy Conversion",
-          "score": 0.014499999582767487
+          "score": 9.999999747378752e-05
         }
       ],
       "keywords": [
         {
-          "name": "TiO2/water interface",
-          "score": 0.859000027179718
+          "name": "photocatalytic water oxidation",
+          "score": 0.9860000014305115
+        },
+        {
+          "name": "photogenerated holes",
+          "score": 0.9760000109672546
+        },
+        {
+          "name": "bismuth vanadate",
+          "score": 0.9480000138282776
         },
         {
           "name": "oxygen evolution reaction",
-          "score": 0.9580000042915344
+          "score": 0.6389999985694885
         },
         {
-          "name": "hole transfer",
-          "score": 0.7149999737739563
-        },
-        {
-          "name": "proton-coupled electron transfer",
-          "score": 0.9200000166893005
-        },
-        {
-          "name": "water dissociation",
-          "score": 0.628000020980835
-        },
-        {
-          "name": "interfacial charge transfer",
-          "score": 0.6919999718666077
-        },
-        {
-          "name": "solar water oxidation",
-          "score": 0.7429999709129333
-        },
-        {
-          "name": "photocatalysis",
-          "score": 0.6600000262260437
-        },
-        {
-          "name": "reaction energetics",
-          "score": 0.5809999704360962
+          "name": "OOH intermediate",
+          "score": 0.5329999923706055
         }
       ],
-      "abstract": "TiO2 is a widely used photocatalyst for water splitting to produce hydrogen; however, its performance is limited by sluggish kinetics and the high overpotential of the oxygen evolution reaction (OER). Herein, we report a first-principles density functional theory study of the energetics and pathways of the first hole transfer process, which serves as the rate-determining step of the oxygen evolution reaction (OER). We constructed the solvation configurations of the TiO2/water interface and identified the surface hole-trapping sites via first-principles molecular dynamics simulations. The energy profiles for proton transfer and electron transfer were established through constrained geometry optimizations. Our results demonstrate that spontaneous water dissociation on the TiO2(001) surface inherently accomplishes the initial deprotonation of water molecules, providing adsorbed OH– as the true reactive precursor. Consequently, the initial proton-coupled electron transfer (PCET) step oxidizes adsorbed OH– to adsorbed O•–, fundamentally diverging from the conventional assumption that intact H2O is oxidized to OH•. Furthermore, this PCET step proceeds via two consecutive processes, proton transfer followed by electron transfer. These findings provide fundamental insights into interfacial hole transfer mechanisms for designing high-efficiency solar water oxidation catalysts.",
+      "abstract": "Interfacial water at semiconductor surfaces plays a central role in photocatalytic water oxidation, yet how its molecular configuration evolves upon photoexcitation and governs oxygen evolution remains poorly understood. Here, combining double-excitation in-situ shell-isolated nanoparticle-enhanced Raman spectroscopy with ab initio molecular dynamics simulations, we reveal the dynamic evolution of interfacial water configurations and key oxygen-evolution intermediates on BiVO4 during photocatalytic water oxidation. Direct Raman evidence demonstrates that photogenerated holes drive interfacial water reorientation from an H-side-down to an O-side-down configuration. This hole-induced reorientation draws adjacent water molecules toward Bi sites, polarizes their O−H bonds via Bi−O coordination, and pre-organizes neighboring oxygen atoms for O−O coupling, thereby promoting *OOH formation and subsequent oxygen evolution. Moreover, this process is strongly facet dependent. BiVO4(010) stabilizes a higher proportion of active O-side-down water and promotes *OOH deprotonation to *OO, accounting for its enhanced photocatalytic activity over BiVO4(110). These findings identify photogenerated-charge-driven interfacial water reconfiguration as an active determinant of photocatalytic water oxidation and provide a molecular-level framework for understanding and designing semiconductor−water interfaces.",
       "cited_by_count": 0,
-      "evidence": "medium-priority keywords: water interface, TiO2; topic queries: titania water interface; recent publication (within 30 days).",
+      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: water interface, TiO2; topic queries: interfacial water; recent publication (within 30 days).",
       "reported_weekly": true,
-      "reported_issue": false,
+      "reported_issue": true,
       "alternate_ids": [
-        "https://openalex.org/W7252690907"
+        "https://openalex.org/W7253901314"
       ]
     },
     {
-      "id": "https://openalex.org/W7212244621",
-      "openalex_id": "W7212244621",
-      "doi": "https://doi.org/10.1007/s44503-026-00027-9",
-      "title": "High-power energy storage and stability of Ti3C2Tx MXene at extreme temperatures",
+      "id": "https://openalex.org/W7252994504",
+      "openalex_id": "W7252994504",
+      "doi": "https://doi.org/10.1016/j.ijhydene.2026.159307",
+      "title": "Interfacial Water Gates O2 Access to a Pt Nanoparticle at the PEMFC Triple-Phase Boundary: DFT-Fitted O2–Pt and Water–Pt Potentials",
+      "publication_date": "2026-12-19",
+      "publication_year": 2026,
+      "type": "article",
+      "source": "International Journal of Hydrogen Energy",
+      "url": "https://doi.org/10.1016/j.ijhydene.2026.159307",
+      "score": 7.0,
+      "score_components": {
+        "tracked_author": 0,
+        "high": 3,
+        "medium": 1,
+        "exclusion": 0,
+        "query": 1.0,
+        "recency": 2.0,
+        "total": 7.0
+      },
+      "matched_high": [
+        "interfacial water"
+      ],
+      "matched_medium": [
+        "graphene"
+      ],
+      "matched_exclusion": [],
+      "matched_queries": [
+        "interfacial water"
+      ],
+      "routes": [
+        "topic"
+      ],
+      "tracked_authors": [],
+      "authors": [
+        {
+          "id": "A5043747994",
+          "name": "Juan C. Jiménez-García",
+          "position": "first",
+          "institutions": [
+            "University of the Basque Country",
+            "Donostia International Physics Center"
+          ]
+        },
+        {
+          "id": "A5046781828",
+          "name": "Germán J. Soldano",
+          "position": "middle",
+          "institutions": [
+            "Consejo Nacional de Investigaciones Científicas y Técnicas",
+            "Universidad Nacional de Córdoba"
+          ]
+        },
+        {
+          "id": "A5024562692",
+          "name": "Marcelo Mario Mariscal",
+          "position": "last",
+          "institutions": [
+            "Consejo Nacional de Investigaciones Científicas y Técnicas",
+            "Universidad de La Laguna",
+            "Universidad Nacional de Córdoba"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "T10409",
+          "name": "Fuel Cells and Related Materials",
+          "score": 0.9369999766349792
+        },
+        {
+          "id": "T10030",
+          "name": "Electrocatalysts for Energy Conversion",
+          "score": 0.06210000067949295
+        },
+        {
+          "id": "T10311",
+          "name": "Advancements in Solid Oxide Fuel Cells",
+          "score": 0.0003000000142492354
+        }
+      ],
+      "keywords": [
+        {
+          "name": "oxygen transport resistance",
+          "score": 0.6200000047683716
+        },
+        {
+          "name": "proton exchange membrane fuel cells",
+          "score": 0.890999972820282
+        },
+        {
+          "name": "platinum nanoparticles",
+          "score": 0.6890000104904175
+        },
+        {
+          "name": "three-phase boundary",
+          "score": 0.8920000195503235
+        },
+        {
+          "name": "interfacial water",
+          "score": 0.9539999961853027
+        },
+        {
+          "name": "water gates",
+          "score": 0.5210000276565552
+        },
+        {
+          "name": "ionomers",
+          "score": 0.5220000147819519
+        },
+        {
+          "name": "Nafion",
+          "score": 0.8859999775886536
+        },
+        {
+          "name": "graphene",
+          "score": 0.4359999895095825
+        },
+        {
+          "name": "oxygen availability",
+          "score": 0.42800000309944153
+        },
+        {
+          "name": "activation barrier",
+          "score": 0.35199999809265137
+        },
+        {
+          "name": "low Pt loading",
+          "score": 0.5580000281333923
+        }
+      ],
+      "abstract": "",
+      "cited_by_count": 0,
+      "evidence": "high-priority keywords: interfacial water; medium-priority keywords: graphene; topic queries: interfacial water; recent publication (within 30 days).",
+      "reported_weekly": true,
+      "reported_issue": true,
+      "alternate_ids": [
+        "https://openalex.org/W7252994504"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7253885982",
+      "openalex_id": "W7253885982",
+      "doi": "https://doi.org/10.1016/j.oceaneng.2026.130128",
+      "title": "Collision-free path following of ships in confined waters: An active fault-tolerant control approach",
+      "publication_date": "2026-12-21",
+      "publication_year": 2026,
+      "type": "article",
+      "source": "Ocean Engineering",
+      "url": "https://doi.org/10.1016/j.oceaneng.2026.130128",
+      "score": 6.0,
+      "score_components": {
+        "tracked_author": 0,
+        "high": 3,
+        "medium": 0,
+        "exclusion": 0,
+        "query": 1.0,
+        "recency": 2.0,
+        "total": 6.0
+      },
+      "matched_high": [
+        "confined water"
+      ],
+      "matched_medium": [],
+      "matched_exclusion": [],
+      "matched_queries": [
+        "confined water"
+      ],
+      "routes": [
+        "topic"
+      ],
+      "tracked_authors": [],
+      "authors": [
+        {
+          "id": "A5078265101",
+          "name": "Jiqiang Li",
+          "position": "first",
+          "institutions": []
+        },
+        {
+          "id": "A5170217654",
+          "name": "Haoyu Liu",
+          "position": "middle",
+          "institutions": []
+        },
+        {
+          "id": "A5170403517",
+          "name": "Guoqing Zhang",
+          "position": "last",
+          "institutions": []
+        }
+      ],
+      "topics": [
+        {
+          "id": "T11622",
+          "name": "Maritime Navigation and Safety",
+          "score": 0.9833999872207642
+        },
+        {
+          "id": "T10586",
+          "name": "Robotic Path Planning Algorithms",
+          "score": 0.009800000116229057
+        },
+        {
+          "id": "T11615",
+          "name": "Control and Dynamics of Mobile Robots",
+          "score": 0.0007999999797903001
+        }
+      ],
+      "keywords": [
+        {
+          "name": "ship collision avoidance",
+          "score": 0.8489999771118164
+        },
+        {
+          "name": "confined water",
+          "score": 0.5600000023841858
+        },
+        {
+          "name": "path following",
+          "score": 0.8220000267028809
+        },
+        {
+          "name": "active fault-tolerant control",
+          "score": 0.9369999766349792
+        },
+        {
+          "name": "ship maneuvering",
+          "score": 0.6600000262260437
+        },
+        {
+          "name": "collision-free navigation",
+          "score": 0.5059999823570251
+        }
+      ],
+      "abstract": "",
+      "cited_by_count": 0,
+      "evidence": "high-priority keywords: confined water; topic queries: confined water; recent publication (within 30 days).",
+      "reported_weekly": true,
+      "reported_issue": true,
+      "alternate_ids": [
+        "https://openalex.org/W7253885982"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7253824765",
+      "openalex_id": "W7253824765",
+      "doi": "https://doi.org/10.3390/chemosensors14120285",
+      "title": "MXene Chemical Sensors: From Surface Chemistry and Charge Transport to Selective, Stable, and Deployable Devices",
+      "publication_date": "2026-12-19",
+      "publication_year": 2026,
+      "type": "article",
+      "source": "Chemosensors",
+      "url": "https://doi.org/10.3390/chemosensors14120285",
+      "score": 6.0,
+      "score_components": {
+        "tracked_author": 0,
+        "high": 3,
+        "medium": 0,
+        "exclusion": 0,
+        "query": 1.0,
+        "recency": 2.0,
+        "total": 6.0
+      },
+      "matched_high": [
+        "interfacial water"
+      ],
+      "matched_medium": [],
+      "matched_exclusion": [],
+      "matched_queries": [
+        "interfacial water"
+      ],
+      "routes": [
+        "topic"
+      ],
+      "tracked_authors": [],
+      "authors": [
+        {
+          "id": "A5078142805",
+          "name": "Najaf Rubab",
+          "position": "first",
+          "institutions": [
+            "Gachon University"
+          ]
+        },
+        {
+          "id": "A5112870520",
+          "name": "TaeYoung Kim",
+          "position": "last",
+          "institutions": [
+            "Gachon University"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "T12046",
+          "name": "MXene and MAX Phase Materials",
+          "score": 0.8353999853134155
+        },
+        {
+          "id": "T10461",
+          "name": "Gas Sensing Nanomaterials and Sensors",
+          "score": 0.1339000016450882
+        },
+        {
+          "id": "T10212",
+          "name": "Electrochemical sensors and biosensors",
+          "score": 0.019600000232458115
+        }
+      ],
+      "keywords": [
+        {
+          "name": "MXene",
+          "score": 0.8790000081062317
+        },
+        {
+          "name": "Ti3C2Tx",
+          "score": 0.9580000042915344
+        },
+        {
+          "name": "chemical sensors",
+          "score": 0.8460000157356262
+        },
+        {
+          "name": "gas sensing",
+          "score": 0.7459999918937683
+        },
+        {
+          "name": "humidity sensing",
+          "score": 0.9509999752044678
+        },
+        {
+          "name": "sweat monitoring",
+          "score": 0.7950000166893005
+        },
+        {
+          "name": "polymer coatings",
+          "score": 0.7369999885559082
+        },
+        {
+          "name": "controlled oxidation",
+          "score": 0.8830000162124634
+        },
+        {
+          "name": "porous supports",
+          "score": 0.9679999947547913
+        },
+        {
+          "name": "printed electrodes",
+          "score": 0.9959999918937683
+        },
+        {
+          "name": "glucose electrode",
+          "score": 0.7860000133514404
+        },
+        {
+          "name": "pH sensor",
+          "score": 0.7990000247955322
+        },
+        {
+          "name": "uric acid detection",
+          "score": 0.7570000290870667
+        },
+        {
+          "name": "lactate detection",
+          "score": 0.9549999833106995
+        },
+        {
+          "name": "microneedles",
+          "score": 0.8420000076293945
+        },
+        {
+          "name": "surface chemistry",
+          "score": 0.5509999990463257
+        },
+        {
+          "name": "charge transport",
+          "score": 0.8650000095367432
+        },
+        {
+          "name": "sensor stability",
+          "score": 0.5329999923706055
+        }
+      ],
+      "abstract": "MXenes combine metallic conductivity, an accessible and tunable surface, and processing from water-based dispersions, which makes them attractive for chemical sensing. A large response from a conductive film, however, does not by itself make a reliable measurement. Adsorption, transport between flakes, interfacial water, catalytic reactions, and sample delivery can each set the signal, and oxidation and deformation change these processes over time. This review links synthesis and signal-generation principles with gas, humidity, sweat, urine, and interstitial fluid sensing. It focuses on Ti3C2Tx and also covers other carbide and carbonitride compositions. Polymer coatings, semiconductor and noble-metal hybrids, controlled oxidation, water-repellent contacts, porous supports, and printed electrodes are discussed in terms of what they do in the device. Case studies include ethanol-responsive MXene/WSe2 junctions, breathable humidity sensors, enzyme-based glucose electrodes, Ti3CNTx/polyaniline (PANI) pH sensors, portable uric-acid assays, microneedle-assisted lactate detection, and chemically programmed sensor arrays. Throughout, measured concentration ranges are separated from calculated detection limits, material durability from retained analytical performance, and exploratory biological tests from independent validation. The central design task is to let the target analyte reach the active interface while controlling water, competing species, and electrical contact. Further progress needs reproducible interfaces, representative sampling, suitable control experiments, and realistic power and validation plans.",
+      "cited_by_count": 0,
+      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
+      "reported_weekly": true,
+      "reported_issue": true,
+      "alternate_ids": [
+        "https://openalex.org/W7253824765"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7252687116",
+      "openalex_id": "W7252687116",
+      "doi": "https://doi.org/10.1016/j.chemgeo.2026.123886",
+      "title": "Atomic-scale mechanism of surface-O relay and Ni promotion in H2 generation on fayalite (010) during serpentinization",
+      "publication_date": "2026-12-18",
+      "publication_year": 2026,
+      "type": "article",
+      "source": "Chemical Geology",
+      "url": "https://doi.org/10.1016/j.chemgeo.2026.123886",
+      "score": 6.0,
+      "score_components": {
+        "tracked_author": 0,
+        "high": 3,
+        "medium": 0,
+        "exclusion": 0,
+        "query": 1.0,
+        "recency": 2.0,
+        "total": 6.0
+      },
+      "matched_high": [
+        "interfacial water"
+      ],
+      "matched_medium": [],
+      "matched_exclusion": [],
+      "matched_queries": [
+        "interfacial water"
+      ],
+      "routes": [
+        "topic"
+      ],
+      "tracked_authors": [],
+      "authors": [
+        {
+          "id": "A5078052001",
+          "name": "Lianming Zhao",
+          "position": "first",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5169458407",
+          "name": "Jifa Fu",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5137032558",
+          "name": "Wenxuan An",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5053004847",
+          "name": "韩文喜",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5169489744",
+          "name": "Jinghao Zhang",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5169510759",
+          "name": "Yuqi Qiu",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5008947832",
+          "name": "Yuan Li",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5040333124",
+          "name": "Xueru Wang",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5137071266",
+          "name": "Zhanchi Zhao",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5169475379",
+          "name": "Xiaojie Liu",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5169447727",
+          "name": "Guang Zhao",
+          "position": "middle",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        },
+        {
+          "id": "A5162247746",
+          "name": "Jing Xu",
+          "position": "last",
+          "institutions": [
+            "China University of Petroleum, East China"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "T10413",
+          "name": "High-pressure geophysics and materials",
+          "score": 0.3521000146865845
+        },
+        {
+          "id": "T11302",
+          "name": "CO2 Sequestration and Geologic Interactions",
+          "score": 0.21960000693798065
+        },
+        {
+          "id": "T10001",
+          "name": "Geological and Geochemical Analysis",
+          "score": 0.06459999829530716
+        }
+      ],
+      "keywords": [
+        {
+          "name": "serpentinization",
+          "score": 0.9929999709129333
+        },
+        {
+          "name": "hydrogen production",
+          "score": 0.7149999737739563
+        },
+        {
+          "name": "fayalite",
+          "score": 0.9100000262260437
+        },
+        {
+          "name": "olivine",
+          "score": 0.8190000057220459
+        },
+        {
+          "name": "nickel substitution",
+          "score": 0.6880000233650208
+        },
+        {
+          "name": "proton transfer",
+          "score": 0.7609999775886536
+        },
+        {
+          "name": "interfacial water",
+          "score": 0.8830000162124634
+        },
+        {
+          "name": "Fe(II) oxidation",
+          "score": 0.7599999904632568
+        },
+        {
+          "name": "water reduction",
+          "score": 0.8529999852180481
+        },
+        {
+          "name": "ab initio molecular dynamics",
+          "score": 0.7360000014305115
+        },
+        {
+          "name": "free energy sampling",
+          "score": 0.8460000157356262
+        }
+      ],
+      "abstract": "",
+      "cited_by_count": 0,
+      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
+      "reported_weekly": true,
+      "reported_issue": true,
+      "alternate_ids": [
+        "https://openalex.org/W7252687116"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7252711281",
+      "openalex_id": "W7252711281",
+      "doi": "https://doi.org/10.1016/j.est.2026.126411",
+      "title": "From solvation shell to interfacial microenvironment: Molecular regulation of the Zn/electrolyte interface for reversible zinc metal anodes",
+      "publication_date": "2026-12-17",
+      "publication_year": 2026,
+      "type": "article",
+      "source": "Journal of Energy Storage",
+      "url": "https://doi.org/10.1016/j.est.2026.126411",
+      "score": 6.0,
+      "score_components": {
+        "tracked_author": 0,
+        "high": 3,
+        "medium": 0,
+        "exclusion": 0,
+        "query": 1.0,
+        "recency": 2.0,
+        "total": 6.0
+      },
+      "matched_high": [
+        "interfacial water"
+      ],
+      "matched_medium": [],
+      "matched_exclusion": [],
+      "matched_queries": [
+        "interfacial water"
+      ],
+      "routes": [
+        "topic"
+      ],
+      "tracked_authors": [],
+      "authors": [
+        {
+          "id": "A5169511703",
+          "name": "Qianyu Wang",
+          "position": "first",
+          "institutions": [
+            "Jilin University",
+            "Key Laboratory of Automobile Materials, Ministry of Education, Jilin University"
+          ]
+        },
+        {
+          "id": "A5169443644",
+          "name": "Ge Yu",
+          "position": "middle",
+          "institutions": [
+            "Jilin University",
+            "Key Laboratory of Automobile Materials, Ministry of Education, Jilin University"
+          ]
+        },
+        {
+          "id": "A5058180841",
+          "name": "Ce Liang",
+          "position": "middle",
+          "institutions": [
+            "Jilin University",
+            "Key Laboratory of Automobile Materials, Ministry of Education, Jilin University"
+          ]
+        },
+        {
+          "id": "A5115694754",
+          "name": "Yufei Wang",
+          "position": "middle",
+          "institutions": [
+            "Jilin University",
+            "Key Laboratory of Automobile Materials, Ministry of Education, Jilin University"
+          ]
+        },
+        {
+          "id": "A5169503062",
+          "name": "Haonan Wang",
+          "position": "middle",
+          "institutions": [
+            "Harbin Institute of Technology"
+          ]
+        },
+        {
+          "id": "A5071276684",
+          "name": "Kaifeng Yu",
+          "position": "last",
+          "institutions": [
+            "Jilin University",
+            "Key Laboratory of Automobile Materials, Ministry of Education, Jilin University"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "T11690",
+          "name": "Aqueous and Flow Batteries",
+          "score": 1.0
+        },
+        {
+          "id": "T10281",
+          "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+          "score": 0.0
+        },
+        {
+          "id": "T11200",
+          "name": "Electrodeposition and Electroless Coatings",
+          "score": 0.0
+        }
+      ],
+      "keywords": [
+        {
+          "name": "zinc anode",
+          "score": 0.8830000162124634
+        },
+        {
+          "name": "imidazolidinyl urea",
+          "score": 0.9509999752044678
+        },
+        {
+          "name": "solvation shell",
+          "score": 0.6809999942779541
+        },
+        {
+          "name": "interfacial water",
+          "score": 0.6779999732971191
+        },
+        {
+          "name": "Zn2+ coordination",
+          "score": 0.7950000166893005
+        },
+        {
+          "name": "hydrogen evolution suppression",
+          "score": 0.8230000138282776
+        },
+        {
+          "name": "interfacial charge transfer",
+          "score": 0.7139999866485596
+        },
+        {
+          "name": "aqueous zinc-ion batteries",
+          "score": 0.722000002861023
+        },
+        {
+          "name": "electrolyte additives",
+          "score": 0.6029999852180481
+        }
+      ],
+      "abstract": "",
+      "cited_by_count": 0,
+      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
+      "reported_weekly": true,
+      "reported_issue": true,
+      "alternate_ids": [
+        "https://openalex.org/W7252711281"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7252599233",
+      "openalex_id": "W7252599233",
+      "doi": "https://doi.org/10.1016/j.mineng.2026.111166",
+      "title": "Experimental evaluation and molecular dynamics simulation of composite surfactant reagents for wetting iron ore fines",
       "publication_date": "2026-12-16",
       "publication_year": 2026,
       "type": "article",
-      "source": "Watt",
-      "url": "https://doi.org/10.1007/s44503-026-00027-9",
+      "source": "Minerals Engineering",
+      "url": "https://doi.org/10.1016/j.mineng.2026.111166",
+      "score": 6.0,
+      "score_components": {
+        "tracked_author": 0,
+        "high": 3,
+        "medium": 0,
+        "exclusion": 0,
+        "query": 1.0,
+        "recency": 2.0,
+        "total": 6.0
+      },
+      "matched_high": [
+        "interfacial water"
+      ],
+      "matched_medium": [],
+      "matched_exclusion": [],
+      "matched_queries": [
+        "interfacial water"
+      ],
+      "routes": [
+        "topic"
+      ],
+      "tracked_authors": [],
+      "authors": [
+        {
+          "id": "A5169362732",
+          "name": "Chao Li",
+          "position": "first",
+          "institutions": [
+            "Northeastern University"
+          ]
+        },
+        {
+          "id": "A5101948069",
+          "name": "Xiaochuan Xu",
+          "position": "middle",
+          "institutions": [
+            "Northeastern University"
+          ]
+        },
+        {
+          "id": "A5169382780",
+          "name": "Xiaowei Gu",
+          "position": "middle",
+          "institutions": [
+            "Northeastern University"
+          ]
+        },
+        {
+          "id": "A5101802254",
+          "name": "Yunqi Zhao",
+          "position": "middle",
+          "institutions": [
+            "Northeastern University"
+          ]
+        },
+        {
+          "id": "A5123504817",
+          "name": "Zhiyuan Wu",
+          "position": "middle",
+          "institutions": [
+            "Northeastern University"
+          ]
+        },
+        {
+          "id": "A5090796972",
+          "name": "Meiman Qin",
+          "position": "middle",
+          "institutions": [
+            "Northeastern University"
+          ]
+        },
+        {
+          "id": "A5123477680",
+          "name": "Yuxiang Zhong",
+          "position": "middle",
+          "institutions": [
+            "Northeastern University"
+          ]
+        },
+        {
+          "id": "A5169348584",
+          "name": "Guang Li",
+          "position": "last",
+          "institutions": [
+            "Ansteel (China)"
+          ]
+        }
+      ],
+      "topics": [
+        {
+          "id": "T11401",
+          "name": "Minerals Flotation and Separation Techniques",
+          "score": 0.9276999831199646
+        },
+        {
+          "id": "T10721",
+          "name": "Surfactants and Colloidal Systems",
+          "score": 0.056299999356269836
+        },
+        {
+          "id": "T11915",
+          "name": "Pickering emulsions and particle stabilization",
+          "score": 0.003800000064074993
+        }
+      ],
+      "keywords": [
+        {
+          "name": "surfactant mixtures",
+          "score": 0.8059999942779541
+        },
+        {
+          "name": "iron ore fines",
+          "score": 0.9020000100135803
+        },
+        {
+          "name": "wettability",
+          "score": 0.8360000252723694
+        },
+        {
+          "name": "settling",
+          "score": 0.40700000524520874
+        },
+        {
+          "name": "interfacial water structure",
+          "score": 0.9190000295639038
+        },
+        {
+          "name": "water diffusion coefficient",
+          "score": 0.8740000128746033
+        },
+        {
+          "name": "quartz surface",
+          "score": 0.5519999861717224
+        },
+        {
+          "name": "sodium dodecyl sulfate",
+          "score": 0.6700000166893005
+        },
+        {
+          "name": "Triton X-100",
+          "score": 0.8700000047683716
+        },
+        {
+          "name": "sodium dodecyl benzene sulfonate",
+          "score": 0.8939999938011169
+        },
+        {
+          "name": "surface tension",
+          "score": 0.7179999947547913
+        },
+        {
+          "name": "contact angle",
+          "score": 0.9350000023841858
+        }
+      ],
+      "abstract": "",
+      "cited_by_count": 0,
+      "evidence": "high-priority keywords: interfacial water; topic queries: interfacial water; recent publication (within 30 days).",
+      "reported_weekly": true,
+      "reported_issue": false,
+      "alternate_ids": [
+        "https://openalex.org/W7252599233"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7253828604",
+      "openalex_id": "W7253828604",
+      "doi": "https://doi.org/10.64898/2026.12.19.26370680",
+      "title": "Millimeter-scale wireless bioelectronic sensor networks for neonatal and pediatric intensive care",
+      "publication_date": "2026-12-21",
+      "publication_year": 2026,
+      "type": "preprint",
+      "source": "medRxiv",
+      "url": "https://doi.org/10.64898/2026.12.19.26370680",
       "score": 4.0,
       "score_components": {
         "tracked_author": 2,
@@ -3477,174 +1478,328 @@
         "seed"
       ],
       "tracked_authors": [
-        "Yury Gogotsi"
+        "John A. Rogers"
       ],
       "authors": [
         {
-          "id": "A5016306924",
-          "name": "Ruocun John Wang",
+          "id": "A5070208169",
+          "name": "Xinming Li",
           "position": "first",
           "institutions": [
-            "University of North Texas",
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5079226352",
-          "name": "Mark Anayee",
+          "id": "A5170275394",
+          "name": "Yue Wang",
           "position": "middle",
           "institutions": [
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5151400666",
-          "name": "Yuan Zhang",
+          "id": "A5104252200",
+          "name": "Glingna Wang",
           "position": "middle",
           "institutions": [
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5024980391",
-          "name": "Muhammad Nihal Naseer",
+          "id": "A5091959261",
+          "name": "Priscilla Jia Yuan Fok",
           "position": "middle",
           "institutions": [
-            "CIC energiGUNE",
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5151333410",
-          "name": "Teng Zhang",
+          "id": "A5138697397",
+          "name": "Sangwon Cha",
           "position": "middle",
           "institutions": [
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5151420324",
-          "name": "Mike Shekhirev",
+          "id": "A5170228657",
+          "name": "Angela Elizabeth Xu",
           "position": "middle",
           "institutions": [
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5081578473",
-          "name": "Kateryna Shevchuk",
+          "id": "A5170405676",
+          "name": "Vivien Yuqi Chen",
           "position": "middle",
           "institutions": [
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5091112732",
-          "name": "Yong‐Jie Hu",
+          "id": "A5087949722",
+          "name": "Xinyi Jiang",
           "position": "middle",
           "institutions": [
-            "Drexel University"
+            "Northwestern University"
           ]
         },
         {
-          "id": "A5035467559",
-          "name": "Yury G. Gogotsi",
+          "id": "A5011376496",
+          "name": "Daniel Faucher",
+          "position": "middle",
+          "institutions": [
+            "McGill University Health Centre",
+            "McGill University"
+          ]
+        },
+        {
+          "id": "A5058519351",
+          "name": "Philippe Lamer",
+          "position": "middle",
+          "institutions": [
+            "McGill University Health Centre",
+            "McGill University"
+          ]
+        },
+        {
+          "id": "A5049162888",
+          "name": "A G Maximov",
+          "position": "middle",
+          "institutions": [
+            "McGill University Health Centre",
+            "McGill University"
+          ]
+        },
+        {
+          "id": "A5170209222",
+          "name": "Mingyu Zhou",
+          "position": "middle",
+          "institutions": [
+            "Northwestern University"
+          ]
+        },
+        {
+          "id": "A5170361931",
+          "name": "Henrike L Schmalfuss",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5170371897",
+          "name": "Leah R West",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5119455049",
+          "name": "Sofia Seewald",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5126120233",
+          "name": "Hanbang Hua",
+          "position": "middle",
+          "institutions": [
+            "Northwestern University"
+          ]
+        },
+        {
+          "id": "A5024296497",
+          "name": "Jacob T. Trueb",
+          "position": "middle",
+          "institutions": [
+            "Northwestern University"
+          ]
+        },
+        {
+          "id": "A5080076299",
+          "name": "Amey Kasbe",
+          "position": "middle",
+          "institutions": [
+            "Northwestern University"
+          ]
+        },
+        {
+          "id": "A5075055723",
+          "name": "Kiona Y. Allen",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5025353855",
+          "name": "Rohit S. Loomba",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5104118867",
+          "name": "Yorman M. Gomez",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5170228032",
+          "name": "Michelle M Steltzer",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5101838343",
+          "name": "Anthony R. Banks",
+          "position": "middle",
+          "institutions": [
+            "Northwestern University"
+          ]
+        },
+        {
+          "id": "A5170337212",
+          "name": "Mingzheng Wu",
+          "position": "middle",
+          "institutions": [
+            "Northwestern University"
+          ]
+        },
+        {
+          "id": "A5170365963",
+          "name": "Shuai Xu",
+          "position": "middle",
+          "institutions": [
+            "Northwestern University"
+          ]
+        },
+        {
+          "id": "A5083862470",
+          "name": "Carolyn C. Foster",
+          "position": "middle",
+          "institutions": [
+            "Lurie Children's Hospital"
+          ]
+        },
+        {
+          "id": "A5073075457",
+          "name": "Guilherme Mendes Sant'Anna",
+          "position": "middle",
+          "institutions": [
+            "McGill University Health Centre",
+            "McGill University"
+          ]
+        },
+        {
+          "id": "A5045551635",
+          "name": "John A. Rogers",
           "position": "last",
           "institutions": [
-            "Drexel University"
+            "Northwestern University"
           ]
         }
       ],
       "topics": [
         {
-          "id": "T12046",
-          "name": "MXene and MAX Phase Materials",
-          "score": 1.0
+          "id": "T11196",
+          "name": "Non-Invasive Vital Sign Monitoring",
+          "score": 0.7026000022888184
         },
         {
-          "id": "T10179",
-          "name": "Supercapacitor Materials and Fabrication",
-          "score": 0.00019999999494757503
+          "id": "T11932",
+          "name": "Wireless Body Area Networks",
+          "score": 0.28439998626708984
         },
         {
-          "id": "T11690",
-          "name": "Aqueous and Flow Batteries",
-          "score": 0.0
+          "id": "T10338",
+          "name": "Advanced Sensor and Energy Harvesting Materials",
+          "score": 0.005900000222027302
         }
       ],
       "keywords": [
         {
-          "name": "Ti3C2Tx MXene",
-          "score": 1.0
+          "name": "sensor networks",
+          "score": 0.6190000176429749
         },
         {
-          "name": "MXene electrodes",
-          "score": 0.8069999814033508
-        },
-        {
-          "name": "redox supercapacitors",
-          "score": 0.843999981880188
-        },
-        {
-          "name": "pseudocapacitors",
-          "score": 0.9120000004768372
-        },
-        {
-          "name": "aqueous electrolyte solutions",
-          "score": 0.671999990940094
-        },
-        {
-          "name": "sulfuric acid electrolyte",
-          "score": 0.8679999709129333
-        },
-        {
-          "name": "titanium dissolution",
-          "score": 0.8489999771118164
-        },
-        {
-          "name": "electrode degradation mechanisms",
+          "name": "neonatal intensive care",
           "score": 0.8859999775886536
         },
         {
-          "name": "Pourbaix diagrams",
-          "score": 0.9039999842643738
+          "name": "pediatric intensive care",
+          "score": 0.9649999737739563
         },
         {
-          "name": "redox potential",
-          "score": 0.48500001430511475
+          "name": "preterm infants",
+          "score": 0.9409999847412109
         },
         {
-          "name": "pH dependence",
-          "score": 0.7459999918937683
+          "name": "physiological monitoring",
+          "score": 0.7570000290870667
         },
         {
-          "name": "anode materials",
-          "score": 0.6660000085830688
+          "name": "cardiac monitoring",
+          "score": 0.7020000219345093
         },
         {
-          "name": "high-power energy storage",
-          "score": 0.7680000066757202
+          "name": "respiratory monitoring",
+          "score": 0.9229999780654907
+        },
+        {
+          "name": "blood oxygenation",
+          "score": 0.8360000252723694
+        },
+        {
+          "name": "body temperature monitoring",
+          "score": 0.7179999947547913
+        },
+        {
+          "name": "motion monitoring",
+          "score": 0.4569999873638153
+        },
+        {
+          "name": "sensor miniaturization",
+          "score": 0.6079999804496765
+        },
+        {
+          "name": "battery replacement",
+          "score": 0.5009999871253967
+        },
+        {
+          "name": "resource-limited settings",
+          "score": 0.6589999794960022
         }
       ],
-      "abstract": "Pseudocapacitors, also known as redox supercapacitors, offer an advantageous balance between energy and power densities, bridging the performance gap between conventional double-layer capacitors and batteries. MXene-based electrochemical capacitors achieve higher energy and power densities than carbon-based supercapacitors, but their electrochemical stability and degradation mechanisms under extreme temperatures remain unexplored, limiting their widespread use. Herein, we show that Ti 3 C 2 T x MXene electrodes exhibit excellent rate capability in 5 M H 2 SO 4 electrolyte from −40 °C to 100 °C, delivering 700 F cm −3 (200 F g −1 ) and a capacity of ~ 80 mAh g −1 at a rate of 300C (12-s charge/discharge time) with over 90% capacitance retention at 70 °C during floating tests at −0.83 V vs. Hg/Hg 2 SO 4 over a month. By systematically varying electrochemical potential, pH, and temperature, we identify titanium dissolution as the principal degradation pathway in strong acids and establish a direct correlation between titanium loss and capacitance decay. Reducing potential suppresses titanium dissolution, thereby extending electrode lifetime. To rationalize the effects of potential and pH, we constructed computational Pourbaix diagrams for Ti 3 C 2 T x at room temperature. The experimentally observed potential- and pH-dependent stability trends are consistent with the predicted thermodynamic stability domains. Our findings position Ti 3 C 2 T x as a promising negative-electrode material in protic aqueous electrolytes for high-power aqueous energy storage over a wide temperature range and demonstrate how computational Pourbaix analysis, combined with temperature-dependent degradation measurements, can guide the selection of durable electrode–electrolyte combinations for aqueous electrochemical systems.",
+      "abstract": "Continuous physiological monitoring is central to neonatal and pediatric intensive care, yet conventional systems compete for limited skin area, interfere with caregiving, and require infrastructure often unavailable in resource-limited settings. Here, we present a family of millimeter-scale wireless bioelectronic button sensors that form time-synchronized, anatomically configurable networks for comprehensive physiological monitoring. Four sensor variants, each with a footprint of less than 1 sq. cm, support continuous assessment of cardiac activity, respiration, blood oxygenation, temperature, motion, and body sounds. Interchangeable power modules permit battery replacement without disturbing the sensor-skin interface. Clinical studies in 14 preterm infants, including five weighing 1,000 g or less, and 14 pediatric cardiac intensive care patients demonstrate flexible, multisite monitoring that accommodates fragile skin, surgical dressings, and existing life-support equipment. Together, extreme miniaturization, modular reusability, low consumable requirements, and compatibility with portable smart devices establish a technological foundation for straightforward, affordable deployment of advanced physiological monitoring, with particular relevance to low- and middle-income countries.",
       "cited_by_count": 0,
-      "evidence": "tracked author(s): Yury Gogotsi; recent publication (within 30 days).",
+      "evidence": "tracked author(s): John A. Rogers; recent publication (within 30 days).",
       "reported_weekly": true,
       "reported_issue": true,
       "alternate_ids": [
-        "https://openalex.org/W7212244621"
+        "https://openalex.org/W7253828604"
       ]
     }
   ],
   "researcher_summary": {
-    "candidates": 162,
+    "candidates": 85,
     "featured": 20,
-    "recommended": 10,
-    "watch": 152,
-    "outside_network": 136,
-    "reappearing": 5,
-    "emerging_activity": 7,
-    "multi_route": 10,
+    "recommended": 16,
+    "watch": 69,
+    "outside_network": 58,
+    "reappearing": 0,
+    "emerging_activity": 10,
+    "multi_route": 16,
     "enriched": 25,
     "enrichment_failed": 0
   },
